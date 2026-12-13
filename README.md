@@ -4,9 +4,9 @@
 
 **Only the macOS build has been manually tested so far.** Windows and Linux builds are experimental. Automated checks do not exercise real MIDI hardware or the graphical interface. Back up your sounds before writing to your instrument.
 
-Each download includes the Editor, Librarian and Sample Converter. Choose macOS for Apple silicon, Windows for x64 or Linux for x64. Extract the archive first. Python is included.
+Each download includes the Editor, Librarian and Sample Converter. Choose macOS for Apple silicon, Windows for x64 or ARM64 or Linux for x64. Extract the archive first. Python is included.
 
-These Python applications run offline. Connect MIDI input and output only for communication with the instrument. The macOS bundle targets Apple silicon and uses an ad hoc signature.
+These Python applications run offline. Connect MIDI input and output only for communication with the instrument. The macOS download is for Apple silicon only (M1 or newer). The published beta.2 binaries target macOS 11 Big Sur or later. This deployment target does not guarantee compatibility with every macOS release. The apps use an ad hoc signature. Intel Macs require a separate build from source.
 
 ## Test the interfaces
 
@@ -18,7 +18,7 @@ In Librarian, open examples/demo.fxl using File > Open. Duplicate the document a
 
 ## Build from source
 
-Build on the target operating system using Python 3.11 or later with Tk support. The automated builds use Python 3.12. Install Git and clone the repository, or download the source archive and open a terminal in the extracted folder.
+Build on the target operating system using Python 3.11 or later with Tk support. The automated builds use Python 3.12 except on Windows ARM64, which uses Python 3.13. Install Git and clone the repository, or download the source archive and open a terminal in the extracted folder.
 
 ```sh
 git clone https://github.com/richb93/FantomX.git
@@ -51,7 +51,7 @@ python test_suite.py
 python build.py
 ```
 
-The three standalone executables are in `dist`. In an ARM Windows VM, use x64 Python to produce x64 executables.
+The three standalone executables are in `dist`. For Windows 11 on ARM, install the ARM64 edition of Python 3.13 and use its interpreter to create a fresh virtual environment. Run the same build commands above. Check the active interpreter with `python -c "import sysconfig; print(sysconfig.get_platform())"`. Expect `win-arm64` for ARM64 or `win-amd64` for x64. If pip needs to compile python-rtmidi, install Visual Studio Build Tools with C++ ARM64 tools and the Windows SDK. Open an ARM64 Native Tools Command Prompt and run `set CC=cl` and `set CXX=cl` before installing the dependencies. Hardware MIDI requires a compatible Windows driver.
 
 ### Linux
 
@@ -75,16 +75,16 @@ Reactivate the environment with the activation command above and run `python bui
 
 ## Automated builds and releases
 
-Pushes to main, pull requests and manual runs under Actions → Build and release build the three platforms. Each job runs offline tests, builds all three apps with PyInstaller and runs each packaged app with `--self-test`. Download the archives from the Actions run.
+Pushes to main, pull requests and manual runs under Actions → Build and release build four native packages. Each job runs offline tests, builds all three apps with PyInstaller and runs each packaged app with `--self-test`. Download the archives from the Actions run.
 
 To publish a release from a tested commit, push a new version tag. For example
 
 ```sh
-git tag v0.1.0-beta.3
-git push origin v0.1.0-beta.3
+git tag v0.1.0-beta.4
+git push origin v0.1.0-beta.4
 ```
 
-After all three builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.
+After all four builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.
 
 ## Editor sample testing
 
