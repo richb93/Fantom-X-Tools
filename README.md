@@ -80,8 +80,8 @@ Pushes to main, pull requests and manual runs under Actions → Build and releas
 To publish a release from a tested commit, push a new version tag. For example
 
 ```sh
-git tag v0.1.0-beta.2
-git push origin v0.1.0-beta.2
+git tag v0.1.0-beta.3
+git push origin v0.1.0-beta.3
 ```
 
 After all three builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.
