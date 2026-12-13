@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, windows-2025, windows-11-arm, ubuntu-24.04]
+        os: [macos-15, macos-15-intel, windows-2025, windows-11-arm, ubuntu-24.04]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
@@ -51,7 +51,7 @@ jobs:
       - run: python package_apps.py
       - uses: actions/upload-artifact@v7
         with:
-          name: FantomX-${{ matrix.os }}
+          name: Fantom-X-Tools-${{ matrix.os }}
           path: packages/*
           if-no-files-found: error
           compression-level: 0
@@ -66,17 +66,17 @@ jobs:
         with:
           path: packages
           merge-multiple: true
-      - name: Publish the four native archives
+      - name: Publish the five native archives
         working-directory: packages
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
-          files=(FantomX-macOS-arm64.zip FantomX-Windows-x64.zip FantomX-Windows-arm64.zip FantomX-Linux-x64.tar.gz)
+          files=(Fantom-X-Tools-macOS-arm64.zip Fantom-X-Tools-macOS-x64.zip Fantom-X-Tools-Windows-x64.zip Fantom-X-Tools-Windows-arm64.zip Fantom-X-Tools-Linux-x64.tar.gz)
           sha256sum "${files[@]}" > SHA256SUMS.txt
           flags=()
           if [[ "$TAG" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
-            --title "Fantom-X $TAG" "${flags[@]}" --generate-notes \
-            --notes "Each archive contains Editor, Librarian and Sample Converter. Only macOS has been manually tested so far. Back up your instrument before writing." \
+            --title "Fantom-X-Tools $TAG" "${flags[@]}" --generate-notes \
+            --notes "Each archive contains Editor, Librarian and Sample Converter. Only macOS on Apple silicon has been manually tested so far. Back up your instrument before writing." \
             "${files[@]}" SHA256SUMS.txt

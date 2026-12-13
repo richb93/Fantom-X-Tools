@@ -1,12 +1,19 @@
-# Fantom-X desktop apps
+# Fantom-X-Tools
 
-[Download releases](https://github.com/richb93/FantomX/releases) · [View builds](https://github.com/richb93/FantomX/actions)
+[Download releases](https://github.com/richb93/Fantom-X-Tools/releases) · [View builds](https://github.com/richb93/Fantom-X-Tools/actions)
 
-**Only the macOS build has been manually tested so far.** Windows and Linux builds are experimental. Automated checks do not exercise real MIDI hardware or the graphical interface. Back up your sounds before writing to your instrument.
+**Only the Apple silicon macOS build has been manually tested so far.** Intel macOS, Windows and Linux builds are experimental. Automated checks do not exercise real MIDI hardware or the graphical interface. Back up your sounds before writing to your instrument.
 
-Each download includes the Editor, Librarian and Sample Converter. Choose macOS for Apple silicon, Windows for x64 or ARM64 or Linux for x64. Extract the archive first. Python is included.
+Each download includes the Editor, Librarian and Sample Converter. Choose macOS (ARM64 or Intel x64), Windows (x64 or ARM64) or Linux (x64). Extract the archive first. Python is included.
 
-These Python applications run offline. Connect MIDI input and output only for communication with the instrument. The macOS download is for Apple silicon only (M1 or newer). The published beta.2 binaries target macOS 11 Big Sur or later. This deployment target does not guarantee compatibility with every macOS release. The apps use an ad hoc signature. Intel Macs require a separate build from source.
+These Python applications run offline. Connect MIDI input and output only for communication with the instrument. Mac builds use an ad hoc signature. In Apple menu → About This Mac, check the chip or processor to choose the correct download.
+
+| Mac processor | Download |
+| --- | --- |
+| Apple silicon (M1 or newer) | `Fantom-X-Tools-macOS-arm64.zip` |
+| Intel | `Fantom-X-Tools-macOS-x64.zip` |
+
+The Apple silicon beta.3 build targets macOS 11 Big Sur or later. A deployment target does not guarantee compatibility with every OS version.
 
 ## Test the interfaces
 
@@ -21,8 +28,8 @@ In Librarian, open examples/demo.fxl using File > Open. Duplicate the document a
 Build on the target operating system using Python 3.11 or later with Tk support. The automated builds use Python 3.12 except on Windows ARM64, which uses Python 3.13. Install Git and clone the repository, or download the source archive and open a terminal in the extracted folder.
 
 ```sh
-git clone https://github.com/richb93/FantomX.git
-cd FantomX
+git clone https://github.com/richb93/Fantom-X-Tools.git
+cd Fantom-X-Tools
 ```
 
 ### macOS
@@ -37,7 +44,7 @@ python test_suite.py
 python build.py
 ```
 
-Open the three application bundles in `dist/`. Use an ARM64 Python interpreter for Apple silicon.
+Open the three application bundles in `dist/`. Use a native Python interpreter for your Mac. Run `python -c "import platform; print(platform.machine())"` to check. Apple silicon should report `arm64` and Intel should report `x86_64`. Run `python package_apps.py` to verify signatures and architecture, run the packaged self-tests and create the corresponding ZIP in `packages/`.
 
 ### Windows
 
@@ -75,16 +82,16 @@ Reactivate the environment with the activation command above and run `python bui
 
 ## Automated builds and releases
 
-Pushes to main, pull requests and manual runs under Actions → Build and release build four native packages. Each job runs offline tests, builds all three apps with PyInstaller and runs each packaged app with `--self-test`. Download the archives from the Actions run.
+Pushes to main, pull requests and manual runs under Actions → Build and release build five native packages. Each job runs offline tests, builds all three apps with PyInstaller and runs each packaged app with `--self-test`. Download the archives from the Actions run.
 
 To publish a release from a tested commit, push a new version tag. For example
 
 ```sh
-git tag v0.1.0-beta.4
-git push origin v0.1.0-beta.4
+git tag v0.1.0-beta.5
+git push origin v0.1.0-beta.5
 ```
 
-After all four builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.
+After all five builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.
 
 ## Editor sample testing
 
