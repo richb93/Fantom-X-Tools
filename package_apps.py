@@ -2,6 +2,8 @@
 from pathlib import Path
 import subprocess
 import sys
+import sysconfig
+import struct
 import tarfile
 import zipfile
 
@@ -13,6 +15,8 @@ names = ['Fantom-X ' + app for app in ('Editor', 'Librarian', 'Sample Converter'
 
 def package():
     out.mkdir(exist_ok=True)
+    if sys.platform == 'win32':
+        arch = {'win-arm64': 'arm64', 'win-amd64': 'x64'}[sysconfig.get_platform()]
     for name in names:
         if sys.platform == 'darwin':
             bundle = dist / (name + '.app')
@@ -20,12 +24,20 @@ def package():
             executable = bundle / 'Contents' / 'MacOS' / name
         else:
             executable = dist / (name + ('.exe' if sys.platform == 'win32' else ''))
+        if sys.platform == 'win32':
+            with executable.open('rb') as binary:
+                binary.seek(60)
+                binary.seek(struct.unpack('<I', binary.read(4))[0])
+                signature, machine = struct.unpack('<4sH', binary.read(6))
+                expected = {'arm64': 0xAA64, 'x64': 0x8664}[arch]
+                if signature != b'PE\0\0' or machine != expected:
+                    raise RuntimeError(f'{name} is not a native {arch} executable')
         subprocess.run([str(executable), '--self-test'], check=True, timeout=120)
     if sys.platform == 'darwin':
         subprocess.run(['zip', '-qry', '-y', str(out / 'FantomX-macOS-arm64.zip'),
                         *(name + '.app' for name in names)], cwd=dist, check=True)
     elif sys.platform == 'win32':
-        with zipfile.ZipFile(out / 'FantomX-Windows-x64.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
+        with zipfile.ZipFile(out / f'FantomX-Windows-{arch}.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
             for name in names:
                 archive.write(dist / (name + '.exe'), name + '.exe')
     else:

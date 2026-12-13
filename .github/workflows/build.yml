@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, windows-2025, ubuntu-24.04]
+        os: [macos-15, windows-2025, windows-11-arm, ubuntu-24.04]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
@@ -23,7 +23,8 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version: ${{ matrix.os == 'windows-11-arm' && '3.13' || '3.12' }}
+          architecture: ${{ (matrix.os == 'windows-11-arm' || matrix.os == 'macos-15') && 'arm64' || 'x64' }}
           cache: pip
       - name: Linux MIDI and Tk dependencies
         if: runner.os == 'Linux'
@@ -31,6 +32,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libasound2-dev python3-tk libjack-jackd2-dev
       - run: python -m pip install -r requirements.txt
+      - name: Verify native Windows dependencies
+        if: runner.os == 'Windows'
+        run: python -c "import tkinter, rtmidi, PIL._imaging, sysconfig; assert sysconfig.get_platform() == 'win-${{ matrix.os == 'windows-11-arm' && 'arm64' || 'amd64' }}'"
       - run: python test_suite.py
       - run: python build.py
       - run: python package_apps.py
@@ -51,13 +55,13 @@ jobs:
         with:
           path: packages
           merge-multiple: true
-      - name: Publish the three native archives
+      - name: Publish the four native archives
         working-directory: packages
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
-          files=(FantomX-macOS-arm64.zip FantomX-Windows-x64.zip FantomX-Linux-x64.tar.gz)
+          files=(FantomX-macOS-arm64.zip FantomX-Windows-x64.zip FantomX-Windows-arm64.zip FantomX-Linux-x64.tar.gz)
           sha256sum "${files[@]}" > SHA256SUMS.txt
           flags=()
           if [[ "$TAG" == *-* ]]; then flags+=(--prerelease); fi
