@@ -1,0 +1,1258 @@
+"Fantom-XR Preset Name File version 1,0,0,0"
+
+Performance  "Seq:Template",85,64,0
+Performance  "Seq:Pop 1   ",85,64,1
+Performance  "Seq:Pop 2   ",85,64,2
+Performance  "Seq:Pop 3   ",85,64,3
+Performance  "Seq:Pop 4   ",85,64,4
+Performance  "Seq:Pop 5   ",85,64,5
+Performance  "Seq:Pop 6   ",85,64,6
+Performance  "Seq:Pop 7   ",85,64,7
+Performance  "Seq:Rock 1  ",85,64,8
+Performance  "Seq:Rock 2  ",85,64,9
+Performance  "Seq:Fusion  ",85,64,10
+Performance  "Seq:Funk    ",85,64,11
+Performance  "Seq:Jazz    ",85,64,12
+Performance  "Seq:HipHop 1",85,64,13
+Performance  "Seq:HipHop 2",85,64,14
+Performance  "Seq:R&B 1   ",85,64,15
+Performance  "Seq:R&B 2   ",85,64,16
+Performance  "Seq:BrkBeats",85,64,17
+Performance  "Seq:Big Beat",85,64,18
+Performance  "Seq:DnB     ",85,64,19
+Performance  "Seq:2 Step  ",85,64,20
+Performance  "Seq:Trance  ",85,64,21
+Performance  "Seq:Techno  ",85,64,22
+Performance  "Seq:Electro ",85,64,23
+Performance  "Seq:Hardcore",85,64,24
+Performance  "Seq:House   ",85,64,25
+Performance  "Seq:Disco   ",85,64,26
+Performance  "Seq:Reggae  ",85,64,27
+Performance  "Seq:Bossa   ",85,64,28
+Performance  "Seq:Latin   ",85,64,29
+Performance  "Seq:EL Samba",85,64,30
+Performance  "Seq:TablaPhr",85,64,31
+Performance  "Seq:Perc Phr",85,64,32
+Performance  "Piano+Str X ",85,64,33
+Performance  "Arctic Zone ",85,64,34
+Performance  "Frozen EP   ",85,64,35
+Performance  "Strings Orch",85,64,36
+Performance  "PopBrsStack ",85,64,37
+Performance  "IcebergGroov",85,64,38
+Performance  "Sad Tale    ",85,64,39
+Performance  "ChillyPlanes",85,64,40
+Performance  "TwilightSong",85,64,41
+Performance  "Anonymous   ",85,64,42
+Performance  "AncientWind ",85,64,43
+Performance  "AutoSequence",85,64,44
+Performance  "Phaser EP 1 ",85,64,45
+Performance  "Phaser EP 2 ",85,64,46
+Performance  "EP Multi    ",85,64,47
+Performance  "Rotary Multi",85,64,48
+Performance  "Bass Multi  ",85,64,49
+Performance  "Dist Gt Mult",85,64,50
+Performance  "Burning Lead",85,64,51
+Performance  "Highland    ",85,64,52
+Performance  "Marshland   ",85,64,53
+Performance  "Rv Piano Pad",85,64,54
+Performance  "Old EP Vinyl",85,64,55
+Performance  "Delay Santur",85,64,56
+Performance  "EpicTrncySyn",85,64,57
+Performance  "Multi Mod Ld",85,64,58
+Performance  "Robot Bass  ",85,64,59
+Performance  "Slice Rv Hit",85,64,60
+Performance  "AutoNoiseOSC",85,64,61
+Performance  "Gated Drum  ",85,64,62
+Performance  "GM2 Template",85,64,63
+Patch        "So true...  ",87,64,0,1
+Patch        "ConcertPiano",87,64,1,1
+Patch        "Warm Piano  ",87,64,2,1
+Patch        "Warm Pad Pno",87,64,3,1
+Patch        "Warm Str Pno",87,64,4,1
+Patch        "BealeSt Walk",87,64,5,1
+Patch        "Rapsody     ",87,64,6,1
+Patch        "JD-800 Piano",87,64,7,1
+Patch        "SA Dance Pno",87,64,8,1
+Patch        "FS E-Grand  ",87,64,9,1
+Patch        "FS Blend Pno",87,64,10,1
+Patch        "LA Piano    ",87,64,11,1
+Patch        "FS 70'EP    ",87,64,12,2
+Patch        "StageEP Trem",87,64,13,2
+Patch        "Back2the60s ",87,64,14,2
+Patch        "Tine EP     ",87,64,15,2
+Patch        "LEO EP      ",87,64,16,2
+Patch        "LonesomeRoad",87,64,17,2
+Patch        "Age'n'Tines ",87,64,18,2
+Patch        "Brill TremEP",87,64,19,2
+Patch        "Crystal EP  ",87,64,20,2
+Patch        "Celestial EP",87,64,21,2
+Patch        "Spirit Tines",87,64,22,2
+Patch        "Psycho EP   ",87,64,23,2
+Patch        "Mk2 Stg phsr",87,64,24,2
+Patch        "SA Stacks   ",87,64,25,2
+Patch        "Backing PhEP",87,64,26,2
+Patch        "Balladeer   ",87,64,27,2
+Patch        "Remember    ",87,64,28,2
+Patch        "FS Wurly    ",87,64,29,2
+Patch        "Wurly Trem  ",87,64,30,2
+Patch        "Super Wurly ",87,64,31,2
+Patch        "Pulse EPno  ",87,64,32,2
+Patch        "Fonky Fonky ",87,64,33,2
+Patch        "FM EP       ",87,64,34,2
+Patch        "FM-777      ",87,64,35,2
+Patch        "FM EPad     ",87,64,36,2
+Patch        "D6 Clavi    ",87,64,37,3
+Patch        "Cutter Clavi",87,64,38,3
+Patch        "FS Clavi    ",87,64,39,3
+Patch        "Funky D     ",87,64,40,3
+Patch        "Phase Clavi ",87,64,41,3
+Patch        "BPF Clavi Ph",87,64,42,3
+Patch        "Pulse Clavi ",87,64,43,3
+Patch        "Analog Clavi",87,64,44,3
+Patch        "Reso Clavi  ",87,64,45,3
+Patch        "Harpsy Clavi",87,64,46,3
+Patch        "FS Harpsi   ",87,64,47,3
+Patch        "Amadeus     ",87,64,48,3
+Patch        "FS Celesta  ",87,64,49,3
+Patch        "FS Glocken  ",87,64,50,4
+Patch        "Music Bells ",87,64,51,4
+Patch        "FS Musicbox ",87,64,52,4
+Patch        "MuBox Pad   ",87,64,53,4
+Patch        "Kalimbells  ",87,64,54,4
+Patch        "Himalaya Ice",87,64,55,4
+Patch        "Dreaming Box",87,64,56,4
+Patch        "Step Ice    ",87,64,57,4
+Patch        "FS Bell 1   ",87,64,58,4
+Patch        "FS Bell 2   ",87,64,59,4
+Patch        "Candy Bell  ",87,64,60,4
+Patch        "FS Chime    ",87,64,61,4
+Patch        "Bell Ring   ",87,64,62,4
+Patch        "Tubular Bell",87,64,63,4
+Patch        "5th Key     ",87,64,64,4
+Patch        "Vibrations  ",87,64,65,5
+Patch        "FS Vibe     ",87,64,66,5
+Patch        "FS Marimba  ",87,64,67,5
+Patch        "FS Xylo     ",87,64,68,5
+Patch        "Ethno Keys  ",87,64,69,5
+Patch        "Synergy MLT ",87,64,70,5
+Patch        "Steel Drums ",87,64,71,5
+Patch        "Xylosizer   ",87,64,72,5
+Patch        "Toy Box     ",87,64,73,5
+Patch        "FullDraw Org",87,64,74,6
+Patch        "StakDraw Org",87,64,75,6
+Patch        "FullStop Org",87,64,76,6
+Patch        "FS Perc Org ",87,64,77,6
+Patch        "Euro Organ  ",87,64,78,6
+Patch        "Perky Organ ",87,64,79,6
+Patch        "LoFi PercOrg",87,64,80,6
+Patch        "Rochno Org  ",87,64,81,6
+Patch        "R&B Organ 1 ",87,64,82,6
+Patch        "R&B Organ 2 ",87,64,83,6
+Patch        "Zepix Organ ",87,64,84,6
+Patch        "Peep Durple ",87,64,85,6
+Patch        "FS Dist Bee ",87,64,86,6
+Patch        "60's Org 1  ",87,64,87,6
+Patch        "60's Org 2  ",87,64,88,6
+Patch        "FS SoapOpera",87,64,89,6
+Patch        "Chapel Organ",87,64,90,6
+Patch        "Grand Pipe  ",87,64,91,6
+Patch        "Masked Opera",87,64,92,6
+Patch        "Pipe Org/Mod",87,64,93,6
+Patch        "Vodkakordion",87,64,94,7
+Patch        "Squeeze Me! ",87,64,95,7
+Patch        "Guinguette  ",87,64,96,7
+Patch        "Harmonderca ",87,64,97,8
+Patch        "BluesHrp V/S",87,64,98,8
+Patch        "Green Bullet",87,64,99,8
+Patch        "SoftNyln Gtr",87,64,100,9
+Patch        "FS Nylon Gt ",87,64,101,9
+Patch        "Wet Nyln Gtr",87,64,102,9
+Patch        "Pre Mass Hum",87,64,103,9
+Patch        "Thick Steel ",87,64,104,9
+Patch        "Uncle Martin",87,64,105,9
+Patch        "Wide Ac Gtr ",87,64,106,9
+Patch        "Comp Stl Gtr",87,64,107,9
+Patch        "Stl Gtr Duo ",87,64,108,9
+Patch        "FS 12str Gtr",87,64,109,9
+Patch        "So good !   ",87,64,110,9
+Patch        "Muted Gtr Pk",87,64,111,10
+Patch        "StratSeq'nce",87,64,112,10
+Patch        "Fixx it     ",87,64,113,10
+Patch        "Jazz Guitar ",87,64,114,10
+Patch        "DynoJazz Gtr",87,64,115,10
+Patch        "Wet TC      ",87,64,116,10
+Patch        "Clean Gtr   ",87,64,117,10
+Patch        "Crimson Gtr ",87,64,118,10
+Patch        "Touchee Funk",87,64,119,10
+Patch        "Plug n' Gig ",87,64,120,10
+Patch        "Kinda Kurt  ",87,64,121,10
+Patch        "Nice Oct Gtr",87,64,122,10
+Patch        "Strat Gtr   ",87,64,123,10
+Patch        "JC Strat Bdy",87,64,124,10
+Patch        "Twin StratsB",87,64,125,10
+Patch        "BluNoteStrat",87,64,126,10
+Patch        "FS Funk Gtr ",87,64,127,10
+Patch        "GK Dubguitar",87,65,0,10
+Patch        "& Scratchee ",87,65,1,10
+Patch        "Touch Drive ",87,65,2,11
+Patch        "FS Chunk    ",87,65,3,11
+Patch        "Trem-o-Vibe ",87,65,4,11
+Patch        "Nice Dist Gt",87,65,5,11
+Patch        "LP Dist     ",87,65,6,11
+Patch        "Hurting Gtr ",87,65,7,11
+Patch        "Searing COSM",87,65,8,11
+Patch        "FS Loud Gtr ",87,65,9,11
+Patch        "FS Plugged!!",87,65,10,11
+Patch        "Punker 1    ",87,65,11,11
+Patch        "FS PowerChd ",87,65,12,11
+Patch        "Punker 2    ",87,65,13,11
+Patch        "Ulti Ac Bass",87,65,14,12
+Patch        "Downright Bs",87,65,15,12
+Patch        "Ultimo Bass ",87,65,16,12
+Patch        "Roomy Bass  ",87,65,17,12
+Patch        "Comp'd JBass",87,65,18,12
+Patch        "FingerMaster",87,65,19,12
+Patch        "CompressBass",87,65,20,12
+Patch        "All Round Bs",87,65,21,12
+Patch        "R&B Bs/Slide",87,65,22,12
+Patch        "Thumb Up!   ",87,65,23,12
+Patch        "Tubby Mute  ",87,65,24,12
+Patch        "Chicken Bass",87,65,25,12
+Patch        "Snug Bass   ",87,65,26,12
+Patch        "Return2Base!",87,65,27,12
+Patch        "A Big Pick  ",87,65,28,12
+Patch        "Basement    ",87,65,29,12
+Patch        "FS Fretnot 1",87,65,30,12
+Patch        "FS Fretnot 2",87,65,31,12
+Patch        "RichFretless",87,65,32,12
+Patch        "Got Pop?    ",87,65,33,12
+Patch        "JBass v/Thmb",87,65,34,12
+Patch        "FS Slap Bass",87,65,35,12
+Patch        "LEO Bass    ",87,65,36,12
+Patch        "Smooth Bass ",87,65,37,13
+Patch        "MC-404 Bass ",87,65,38,13
+Patch        "SH-101 Bs 1 ",87,65,39,13
+Patch        "FS Syn Bass1",87,65,40,13
+Patch        "Electro Rubb",87,65,41,13
+Patch        "R&B Bass 1  ",87,65,42,13
+Patch        "Enorjizor   ",87,65,43,13
+Patch        "LowFat Bass ",87,65,44,13
+Patch        "Doze Bass   ",87,65,45,13
+Patch        "FS Flat Bs  ",87,65,46,13
+Patch        "Saw&MG Bass ",87,65,47,13
+Patch        "R&B Bass 2  ",87,65,48,13
+Patch        "Foundation  ",87,65,49,13
+Patch        "R&B Bass 3  ",87,65,50,13
+Patch        "HipHop Bs 1 ",87,65,51,13
+Patch        "HipHop Bs 2 ",87,65,52,13
+Patch        "Solid Goa   ",87,65,53,13
+Patch        "ResoSyn Bs 1",87,65,54,13
+Patch        "SH-1 Bass   ",87,65,55,13
+Patch        "SH-101 Bs 2 ",87,65,56,13
+Patch        "FS Syn Bass2",87,65,57,13
+Patch        "Poly Bass   ",87,65,58,13
+Patch        "Punch MG 1  ",87,65,59,13
+Patch        "Gashed Bass ",87,65,60,13
+Patch        "Q Bass      ",87,65,61,13
+Patch        "FS Rubber Bs",87,65,62,13
+Patch        "ResoSyn Bs 2",87,65,63,13
+Patch        "Super-G DX  ",87,65,64,13
+Patch        "Punch MG 2  ",87,65,65,13
+Patch        "Kickin' Bass",87,65,66,13
+Patch        "OilDrum Bass",87,65,67,13
+Patch        "Glide-iator ",87,65,68,13
+Patch        "MG+SubOsc Bs",87,65,69,13
+Patch        "FS Unison Bs",87,65,70,13
+Patch        "TexturedBusy",87,65,71,13
+Patch        "Detune Bass ",87,65,72,13
+Patch        "Lo Bass     ",87,65,73,13
+Patch        "SQ Pan      ",87,65,74,13
+Patch        "FS GarageBs1",87,65,75,13
+Patch        "FS GarageBs2",87,65,76,13
+Patch        "Sub Sonic   ",87,65,77,13
+Patch        "FS Jungle Bs",87,65,78,13
+Patch        "R&B Bass 4  ",87,65,79,13
+Patch        "Beepin Bass ",87,65,80,13
+Patch        "MC-TB Bass  ",87,65,81,13
+Patch        "Acdg Bass   ",87,65,82,13
+Patch        "Loco Voco   ",87,65,83,13
+Patch        "TBasic      ",87,65,84,13
+Patch        "Unplug it!  ",87,65,85,13
+Patch        "V.Form Bass ",87,65,86,13
+Patch        "S&H Bass    ",87,65,87,13
+Patch        "Destroyed Bs",87,65,88,13
+Patch        "FS Acid Bs  ",87,65,89,13
+Patch        "Lo-Fi TB    ",87,65,90,13
+Patch        "Violin      ",87,65,91,14
+Patch        "Viola       ",87,65,92,14
+Patch        "Cello       ",87,65,93,14
+Patch        "Contrabass  ",87,65,94,14
+Patch        "Dolce Qrt   ",87,65,95,14
+Patch        "Chamber Str ",87,65,96,14
+Patch        "Small Str   ",87,65,97,14
+Patch        "Studio Sect.",87,65,98,14
+Patch        "Stringz 101 ",87,65,99,14
+Patch        "Crossed Bows",87,65,100,14
+Patch        "FS Strings  ",87,65,101,14
+Patch        "2-way Sect. ",87,65,102,14
+Patch        "Warm Strings",87,65,103,14
+Patch        "Stacc mp Str",87,65,104,14
+Patch        "Magnolia Str",87,65,105,14
+Patch        "Movie Scene ",87,65,106,14
+Patch        "Gang Strangs",87,65,107,14
+Patch        "Clustered!?!",87,65,108,14
+Patch        "DramaSect/sw",87,65,109,14
+Patch        "DelicatePizz",87,65,110,14
+Patch        "Vls PizzHall",87,65,111,14
+Patch        "Orch Pizz   ",87,65,112,14
+Patch        "Wind & Str 1",87,65,113,15
+Patch        "Wind & Str 2",87,65,114,15
+Patch        "Farewell    ",87,65,115,15
+Patch        "Orch & Horns",87,65,116,15
+Patch        "Soft Orch 1 ",87,65,117,15
+Patch        "Soft Orch 2 ",87,65,118,15
+Patch        "Henry IX    ",87,65,119,15
+Patch        "Ending Scene",87,65,120,15
+Patch        "Good Old Day",87,65,121,17
+Patch        "FS WindWood ",87,65,122,17
+Patch        "Clarence.net",87,65,123,17
+Patch        "FS Oboe     ",87,65,124,17
+Patch        "Hall Oboe   ",87,65,125,17
+Patch        "English Horn",87,65,126,17
+Patch        "Bassoon     ",87,65,127,17
+Patch        "FS Flute    ",87,66,0,18
+Patch        "Atk Flute   ",87,66,1,18
+Patch        "Piccolo     ",87,66,2,18
+Patch        "Andes Mood  ",87,66,3,18
+Patch        "Pan Pipes   ",87,66,4,18
+Patch        "Solo Tp     ",87,66,5,19
+Patch        "Horn Chops  ",87,66,6,19
+Patch        "Flugel Horn ",87,66,7,19
+Patch        "Spit Flugel ",87,66,8,19
+Patch        "Mute Tp /Mod",87,66,9,19
+Patch        "Harmon Mute ",87,66,10,19
+Patch        "Soft Tb     ",87,66,11,19
+Patch        "Solo Tb     ",87,66,12,19
+Patch        "Solo Bone   ",87,66,13,19
+Patch        "Grande Tuba ",87,66,14,19
+Patch        "FS Tuba     ",87,66,15,19
+Patch        "StackTp Sect",87,66,16,19
+Patch        "Tb Section  ",87,66,17,19
+Patch        "TpTb Sect.  ",87,66,18,19
+Patch        "FS Brass    ",87,66,19,19
+Patch        "DynamicBrass",87,66,20,19
+Patch        "Tpts & Tmbs ",87,66,21,19
+Patch        "Brass & Sax ",87,66,22,19
+Patch        "BrassPartOut",87,66,23,19
+Patch        "Simple Tutti",87,66,24,19
+Patch        "Full sForza ",87,66,25,19
+Patch        "F.Horns Sect",87,66,26,19
+Patch        "Stereo Brass",87,66,27,19
+Patch        "Brass Fall  ",87,66,28,19
+Patch        "FS Saw Brass",87,66,29,20
+Patch        "Wide SynBrss",87,66,30,20
+Patch        "DetuneSawBrs",87,66,31,20
+Patch        "J-Pop Brass ",87,66,32,20
+Patch        "Brash!      ",87,66,33,20
+Patch        "Jump For KY ",87,66,34,20
+Patch        "Neo SuperBrs",87,66,35,20
+Patch        "SoftSynBrass",87,66,36,20
+Patch        "Silky JP    ",87,66,37,20
+Patch        "Silk Brs Pad",87,66,38,20
+Patch        "FatSynBrass ",87,66,39,20
+Patch        "Soprano Sax ",87,66,40,21
+Patch        "Solo Sop Sax",87,66,41,21
+Patch        "Alto mp     ",87,66,42,21
+Patch        "Alto Sax    ",87,66,43,21
+Patch        "Solo AltoSax",87,66,44,21
+Patch        "AltoLead Sax",87,66,45,21
+Patch        "Tenor Sax   ",87,66,46,21
+Patch        "Fat TenorSax",87,66,47,21
+Patch        "Baritone Sax",87,66,48,21
+Patch        "Sax Sect. 1 ",87,66,49,21
+Patch        "Sax Sect. 2 ",87,66,50,21
+Patch        "Horny Sax   ",87,66,51,21
+Patch        "R&B TriLead ",87,66,52,23
+Patch        "PeakArpSine ",87,66,53,23
+Patch        "Theramax    ",87,66,54,23
+Patch        "FS Sqr Lead ",87,66,55,23
+Patch        "Dawn Of Pan ",87,66,56,23
+Patch        "Sqr Diamond ",87,66,57,23
+Patch        "FS SoftLead ",87,66,58,23
+Patch        "Mid Saw Ld  ",87,66,59,23
+Patch        "FS ResoLead ",87,66,60,23
+Patch        "Dig-n-Duke  ",87,66,61,23
+Patch        "Modulated Ld",87,66,62,23
+Patch        "Waspy Lead  ",87,66,63,23
+Patch        "Mew Lead    ",87,66,64,23
+Patch        "Violin Lead ",87,66,65,23
+Patch        "Oscillo Lead",87,66,66,23
+Patch        "JP Saw Lead ",87,66,67,23
+Patch        "MG Sqr Lead ",87,66,68,23
+Patch        "Tristar     ",87,66,69,23
+Patch        "Mod Lead    ",87,66,70,23
+Patch        "Digital Ld 1",87,66,71,23
+Patch        "Chubby Lead ",87,66,72,23
+Patch        "Sneaky Leady",87,66,73,23
+Patch        "SoloNzPeaker",87,66,74,23
+Patch        "Clone Zone  ",87,66,75,23
+Patch        "Legato Tkno ",87,66,76,23
+Patch        "DC Triangle ",87,66,77,22
+Patch        "Sqr-Seqence ",87,66,78,22
+Patch        "Griggley    ",87,66,79,22
+Patch        "Pure Square ",87,66,80,22
+Patch        "Legato Saw  ",87,66,81,22
+Patch        "Lone Prophat",87,66,82,22
+Patch        "Porta SoloLd",87,66,83,22
+Patch        "FS Saw Ld 1 ",87,66,84,22
+Patch        "FS Saw Ld 2 ",87,66,85,22
+Patch        "Wind Syn Ld ",87,66,86,22
+Patch        "Dual Profs  ",87,66,87,22
+Patch        "Gwyo Press  ",87,66,88,22
+Patch        "\"Q\" DualSaws",87,66,89,22
+Patch        "Mogulator Ld",87,66,90,22
+Patch        "DirtyVoltage",87,66,91,22
+Patch        "Clean?      ",87,66,92,22
+Patch        "Distortion  ",87,66,93,22
+Patch        "FS Syn Ld   ",87,66,94,22
+Patch        "SynLead 0322",87,66,95,22
+Patch        "Digital Ld 2",87,66,96,22
+Patch        "X-Sink Delay",87,66,97,22
+Patch        "Noized Lead ",87,66,98,22
+Patch        "Space Lead  ",87,66,99,22
+Patch        "Destroyed Ld",87,66,100,22
+Patch        "SyncModulate",87,66,101,22
+Patch        "Sync Tank   ",87,66,102,22
+Patch        "Squareheads ",87,66,103,22
+Patch        "Distorted MG",87,66,104,22
+Patch        "SonicVampire",87,66,105,22
+Patch        "Blue Meanie ",87,66,106,22
+Patch        "Defcon      ",87,66,107,22
+Patch        "Stimulation ",87,66,108,22
+Patch        "Sub Hit     ",87,66,109,16
+Patch        "Blue Ice    ",87,66,110,16
+Patch        ".16 Orch    ",87,66,111,16
+Patch        "In da Cave  ",87,66,112,16
+Patch        "BlastfrmPast",87,66,113,16
+Patch        "Smear Hit 1 ",87,66,114,16
+Patch        "Smear Hit 2 ",87,66,115,16
+Patch        "Good Old Hit",87,66,116,16
+Patch        "Mix Hit 1   ",87,66,117,16
+Patch        "Philly Hit  ",87,66,118,16
+Patch        "Mojo Man    ",87,66,119,16
+Patch        "Cheezy Movie",87,66,120,16
+Patch        "Mix Hit 2   ",87,66,121,16
+Patch        "Lo-Fi Hit   ",87,66,122,16
+Patch        "2ble Action ",87,66,123,16
+Patch        "Funk Chank  ",87,66,124,16
+Patch        "Venus       ",87,66,125,16
+Patch        "AluminmWires",87,66,126,24
+Patch        "Raven Chord ",87,66,127,24
+Patch        "HPF Sweep   ",87,67,0,24
+Patch        "Moon Synth  ",87,67,1,24
+Patch        "DelyResoSaws",87,67,2,24
+Patch        "R-Trance    ",87,67,3,24
+Patch        "Alpha Retro ",87,67,4,24
+Patch        "Nu Hoover   ",87,67,5,24
+Patch        "Hoovercraft ",87,67,6,24
+Patch        "Braatz...   ",87,67,7,24
+Patch        "AllinOneRiff",87,67,8,24
+Patch        "YZ Again    ",87,67,9,24
+Patch        "Flazzy Lead ",87,67,10,24
+Patch        "Coffee Bee  ",87,67,11,24
+Patch        "Sweet House ",87,67,12,24
+Patch        "Alien Bubble",87,67,13,24
+Patch        "LowFreqHit  ",87,67,14,24
+Patch        "Loonacy     ",87,67,15,24
+Patch        "Periscope   ",87,67,16,24
+Patch        "Electrostars",87,67,17,24
+Patch        "Going Mad!  ",87,67,18,24
+Patch        "LoFiSequence",87,67,19,24
+Patch        "DreamInColor",87,67,20,24
+Patch        "MelodicDrums",87,67,21,24
+Patch        "Techno Snips",87,67,22,24
+Patch        "TB Wah      ",87,67,23,24
+Patch        "Waving TB303",87,67,24,24
+Patch        "Digi Seq    ",87,67,25,24
+Patch        "Seq Saw     ",87,67,26,24
+Patch        "Reso Seq Saw",87,67,27,24
+Patch        "DetuneSeqSaw",87,67,28,24
+Patch        "Technotribe ",87,67,29,24
+Patch        "MetalVoxBox ",87,67,30,24
+Patch        "Teethy Grit ",87,67,31,24
+Patch        "Repertition ",87,67,32,24
+Patch        "Jucy Saw    ",87,67,33,27
+Patch        "Cue Tip     ",87,67,34,27
+Patch        "TB-Sequence ",87,67,35,27
+Patch        "Europe Xpres",87,67,36,27
+Patch        "Squeepy     ",87,67,37,27
+Patch        "Atmorave    ",87,67,38,27
+Patch        "DOC Stack   ",87,67,39,27
+Patch        "Sweep Lead  ",87,67,40,27
+Patch        "Digitaless  ",87,67,41,27
+Patch        "Flip Pad    ",87,67,42,27
+Patch        "Short Detune",87,67,43,27
+Patch        "forSequence ",87,67,44,27
+Patch        "Memory Pluck",87,67,45,27
+Patch        "Metalic Bass",87,67,46,27
+Patch        "Aqua        ",87,67,47,27
+Patch        "Big Planet  ",87,67,48,27
+Patch        "Wet Atax    ",87,67,49,27
+Patch        "Houze Clavi ",87,67,50,27
+Patch        "SuperSawSlow",87,67,51,27
+Patch        "TranceSaws  ",87,67,52,27
+Patch        "Trancy Synth",87,67,53,27
+Patch        "Saw Stack   ",87,67,54,27
+Patch        "Frgile Saws ",87,67,55,27
+Patch        "Steamed Sawz",87,67,56,27
+Patch        "RAVtune     ",87,67,57,27
+Patch        "Bustranza   ",87,67,58,27
+Patch        "AftTch Ji-n ",87,67,59,27
+Patch        "JP OctAttack",87,67,60,27
+Patch        "Oct Unison  ",87,67,61,27
+Patch        "Xtatic      ",87,67,62,27
+Patch        "Dirty Combo ",87,67,63,27
+Patch        "FM's Attack ",87,67,64,27
+Patch        "Impression  ",87,67,65,27
+Patch        "Digi-vox Syn",87,67,66,27
+Patch        "Fairy Factor",87,67,67,27
+Patch        "Tempest     ",87,67,68,27
+Patch        "X-Racer     ",87,67,69,27
+Patch        "TB Booster  ",87,67,70,27
+Patch        "Syn-Orch/Mod",87,67,71,27
+Patch        "Pressyn     ",87,67,72,27
+Patch        "High Five   ",87,67,73,27
+Patch        "4DaCommonMan",87,67,74,27
+Patch        "Orgaenia    ",87,67,75,27
+Patch        "Sleeper     ",87,67,76,27
+Patch        "Sugar Synth ",87,67,77,27
+Patch        "Ice Palace  ",87,67,78,27
+Patch        "Story Harp  ",87,67,79,27
+Patch        "LostParadise",87,67,80,27
+Patch        "Magnetic 5th",87,67,81,27
+Patch        "Jazz Doos   ",87,67,82,30
+Patch        "Beat Vox    ",87,67,83,30
+Patch        "Scat Beats  ",87,67,84,30
+Patch        "Choir Aahs 1",87,67,85,30
+Patch        "Choir Aahs 2",87,67,86,30
+Patch        "ChoirOoh/Aft",87,67,87,30
+Patch        "Angels Choir",87,67,88,30
+Patch        "Angelique   ",87,67,89,30
+Patch        "Gospel Oohs ",87,67,90,30
+Patch        "Uhmmm       ",87,67,91,30
+Patch        "Aah Vox     ",87,67,92,30
+Patch        "Morning Star",87,67,93,30
+Patch        "Syn Opera   ",87,67,94,30
+Patch        "BeautifulOne",87,67,95,30
+Patch        "Ooze        ",87,67,96,30
+Patch        "Aerial Choir",87,67,97,30
+Patch        "3D Vox      ",87,67,98,30
+Patch        "FS Sqr Pad  ",87,67,99,29
+Patch        "FS Hollow   ",87,67,100,29
+Patch        "Silk Pad    ",87,67,101,29
+Patch        "WarmReso Pad",87,67,102,29
+Patch        "FS Soft Pad ",87,67,103,29
+Patch        "Soft Breeze ",87,67,104,29
+Patch        "JP Strings 1",87,67,105,29
+Patch        "JP Strings 2",87,67,106,29
+Patch        "FS Syn Str  ",87,67,107,29
+Patch        "Syn Strings ",87,67,108,29
+Patch        "OB Slow Str ",87,67,109,29
+Patch        "Super SynStr",87,67,110,29
+Patch        "Strings Pad ",87,67,111,29
+Patch        "R&B SoftPad ",87,67,112,29
+Patch        "Reso Pad    ",87,67,113,29
+Patch        "Phat Pad    ",87,67,114,29
+Patch        "FS PhaserPad",87,67,115,29
+Patch        "Mystic Str  ",87,67,116,29
+Patch        "Glass Organ ",87,67,117,29
+Patch        "Wind Pad    ",87,67,118,29
+Patch        "Combination ",87,67,119,29
+Patch        "HumanKindnes",87,67,120,29
+Patch        "Atmospherics",87,67,121,29
+Patch        "Terra Nostra",87,67,122,29
+Patch        "OB Aaahs    ",87,67,123,29
+Patch        "Vulcano Pad ",87,67,124,29
+Patch        "Cloud #9    ",87,67,125,29
+Patch        "Lostscapes  ",87,67,126,29
+Patch        "Organic Pad ",87,67,127,29
+Patch        "Digital Aahs",87,68,0,29
+Patch        "FreezinNight",87,68,1,29
+Patch        "FS MovinPad ",87,68,2,29
+Patch        "Seq-Pad 1   ",87,68,3,29
+Patch        "Digi-Swell  ",87,68,4,28
+Patch        "Stringship  ",87,68,5,28
+Patch        "SaturnHolida",87,68,6,28
+Patch        "India Garden",87,68,7,28
+Patch        "OB Rezo Pad ",87,68,8,28
+Patch        "Sonic Surfer",87,68,9,28
+Patch        "\"2 Point 2\" ",87,68,10,28
+Patch        "2.2 Pad     ",87,68,11,28
+Patch        "New Year Day",87,68,12,28
+Patch        "Mod Dare    ",87,68,13,28
+Patch        "Neuro-Drone ",87,68,14,28
+Patch        "In The Pass ",87,68,15,28
+Patch        "Polar Night ",87,68,16,28
+Patch        "Electric Pad",87,68,17,28
+Patch        "MistOver5ths",87,68,18,28
+Patch        "Voyager     ",87,68,19,28
+Patch        "Cosmic Rays ",87,68,20,28
+Patch        "Gritty Pad  ",87,68,21,28
+Patch        "Distant Sun ",87,68,22,28
+Patch        "Filmscape   ",87,68,23,28
+Patch        "BillionStars",87,68,24,28
+Patch        "Sand Pad    ",87,68,25,28
+Patch        "Fat Stacks  ",87,68,26,28
+Patch        "ReverseSweep",87,68,27,28
+Patch        "HugeSoundMod",87,68,28,28
+Patch        "Metal Swell ",87,68,29,28
+Patch        "ShapeURMusic",87,68,30,25
+Patch        "Synth Force ",87,68,31,25
+Patch        "Trance Split",87,68,32,25
+Patch        "Step Trance ",87,68,33,25
+Patch        "Chop Synth  ",87,68,34,25
+Patch        "Euro Teuro  ",87,68,35,25
+Patch        "Auto Trance ",87,68,36,25
+Patch        "Eureggae    ",87,68,37,25
+Patch        "Sorry4theDLY",87,68,38,25
+Patch        "Beat Pad    ",87,68,39,25
+Patch        "FS ResoStep ",87,68,40,25
+Patch        "TMT Seq Pad ",87,68,41,25
+Patch        "ZipDoggyDoDa",87,68,42,25
+Patch        "ForYourBreak",87,68,43,25
+Patch        "HPF Slicer  ",87,68,44,25
+Patch        "DarknessSide",87,68,45,25
+Patch        "Sliced Choir",87,68,46,25
+Patch        "Digi-Doo    ",87,68,47,25
+Patch        "PanningFrmnt",87,68,48,25
+Patch        "Dirty Beat  ",87,68,49,25
+Patch        "Hellrazor   ",87,68,50,25
+Patch        "Electrons   ",87,68,51,25
+Patch        "Protons     ",87,68,52,25
+Patch        "FS AlphaRave",87,68,53,25
+Patch        "Brisk Vortex",87,68,54,25
+Patch        "FS Throbulax",87,68,55,25
+Patch        "FS Lonizer  ",87,68,56,25
+Patch        "FS Strobe   ",87,68,57,25
+Patch        "VirtualHuman",87,68,58,25
+Patch        "FS Line     ",87,68,59,25
+Patch        "StepPitShift",87,68,60,25
+Patch        "Sever       ",87,68,61,25
+Patch        "Pad Pulses  ",87,68,62,25
+Patch        "Dub Tales   ",87,68,63,25
+Patch        "Seq-Pad 2   ",87,68,64,25
+Patch        "Nice Kalimba",87,68,65,31
+Patch        "Quiet River ",87,68,66,31
+Patch        "Teky Drop   ",87,68,67,31
+Patch        "Pat is away ",87,68,68,31
+Patch        "FS Sitar 1  ",87,68,69,31
+Patch        "FS Sitar 2  ",87,68,70,31
+Patch        "Sitar on C  ",87,68,71,31
+Patch        "Sitar Baby  ",87,68,72,31
+Patch        "EasternDlite",87,68,73,31
+Patch        "Elec Sitar  ",87,68,74,31
+Patch        "Neo Sitar   ",87,68,75,31
+Patch        "Bosporus    ",87,68,76,31
+Patch        "Santur Stack",87,68,77,31
+Patch        "Aerial Harp ",87,68,78,31
+Patch        "Harpiness   ",87,68,79,31
+Patch        "TroubadorEns",87,68,80,31
+Patch        "Jamisen     ",87,68,81,31
+Patch        "Koto        ",87,68,82,31
+Patch        "Monsoon     ",87,68,83,31
+Patch        "Bend Koto   ",87,68,84,31
+Patch        "LongDistance",87,68,85,32
+Patch        "Ambi Shaku  ",87,68,86,32
+Patch        "FS PipeDream",87,68,87,32
+Patch        "FS Lochscape",87,68,88,32
+Patch        "FS Far East ",87,68,89,32
+Patch        "Banjo       ",87,68,90,33
+Patch        "Breath Slice",87,68,91,26
+Patch        "Lazer Points",87,68,92,26
+Patch        "Chaos 2003  ",87,68,93,26
+Patch        "SoundOnSound",87,68,94,26
+Patch        "Low Beat-S  ",87,68,95,26
+Patch        "Control Room",87,68,96,26
+Patch        "FS Try This!",87,68,97,26
+Patch        "OutOf  sortz",87,68,98,26
+Patch        "Seq         ",87,68,99,26
+Patch        "Scatter     ",87,68,100,26
+Patch        "WaitnOutside",87,68,101,26
+Patch        "Ambience    ",87,68,102,26
+Patch        "Fantom Noise",87,68,103,26
+Patch        "Breath Echo ",87,68,104,26
+Patch        "SoundStrange",87,68,105,26
+Patch        "Cosmic Pulse",87,68,106,26
+Patch        "Faked Piano ",87,68,107,26
+Patch        "Tubulence   ",87,68,108,26
+Patch        "South Pole  ",87,68,109,26
+Patch        "FS Crystal  ",87,68,110,26
+Patch        "ResoSweep Dn",87,68,111,26
+Patch        "Zap B3 & C4 ",87,68,112,26
+Patch        "PolySweep Nz",87,68,113,26
+Patch        "New Planetz ",87,68,114,26
+Patch        "Strange Land",87,68,115,26
+Patch        "Trancer     ",87,68,116,26
+Patch        "S&H Voc     ",87,68,117,26
+Patch        "12th Planet ",87,68,118,26
+Patch        "Ambidextrous",87,68,119,35
+Patch        "En-co-re    ",87,68,120,35
+Patch        "Mobile Phone",87,68,121,35
+Patch        "Beat (C4)   ",87,68,122,36
+Patch        "StepLFO Ens ",87,68,123,36
+Patch        "Timpani+Low ",87,68,124,34
+Patch        "Timpani Roll",87,68,125,34
+Patch        "Bass Drum   ",87,68,126,34
+Patch        "Techno Craft",87,68,127,38
+Patch        "ConcertGrand",87,69,0,1
+Patch        "Hall Concert",87,69,1,1
+Patch        "Bright Tune ",87,69,2,1
+Patch        "Mellow Tune ",87,69,3,1
+Patch        "Back E-Grand",87,69,4,2
+Patch        "EP mkI      ",87,69,5,2
+Patch        "Stage EP    ",87,69,6,2
+Patch        "MKS20EnsemEP",87,69,7,2
+Patch        "UltimatGrand",87,69,8,1
+Patch        "X Pure Grand",87,69,9,1
+Patch        "Studio Grand",87,69,10,1
+Patch        "88ConcertPno",87,69,11,1
+Patch        "DryStudio88 ",87,69,12,1
+Patch        "First Choice",87,69,13,1
+Patch        "Rokkin' pF  ",87,69,14,1
+Patch        "Dark Grand  ",87,69,15,1
+Patch        "Piano Oz    ",87,69,16,1
+Patch        "Grand Hall  ",87,69,17,1
+Patch        "X Piano +Str",87,69,18,1
+Patch        "Arie Piano  ",87,69,19,1
+Patch        "Cicada Piano",87,69,20,1
+Patch        "Clare Voyent",87,69,21,1
+Patch        "X Piano +Pad",87,69,22,1
+Patch        "X Piano +Vox",87,69,23,1
+Patch        "FX Piano    ",87,69,24,1
+Patch        "AmbientPiano",87,69,25,1
+Patch        "Tre EP      ",87,69,26,2
+Patch        "Stage Phazer",87,69,27,2
+Patch        "StageCabinet",87,69,28,2
+Patch        "AMP EP      ",87,69,29,2
+Patch        "VelPanWurly ",87,69,30,2
+Patch        "Mr.AXXE     ",87,69,31,2
+Patch        "1983 EP     ",87,69,32,2
+Patch        "EP Stack    ",87,69,33,2
+Patch        "EP Belle    ",87,69,34,2
+Patch        "Chocolate EP",87,69,35,2
+Patch        "Abstract EP ",87,69,36,2
+Patch        "Ringy EP    ",87,69,37,2
+Patch        "Hipchord    ",87,69,38,2
+Patch        "Snappy Clav ",87,69,39,3
+Patch        "Over-D6     ",87,69,40,3
+Patch        "CoupleHarpsi",87,69,41,3
+Patch        "HimalayaThaw",87,69,42,4
+Patch        "Ballad Bells",87,69,43,4
+Patch        "Bell Monitor",87,69,44,4
+Patch        "SideBandBell",87,69,45,4
+Patch        "SBF Saw Bell",87,69,46,4
+Patch        "TubyRuesday ",87,69,47,4
+Patch        "Music Box 2 ",87,69,48,4
+Patch        "AirPluck    ",87,69,49,5
+Patch        "Airie Vibez ",87,69,50,5
+Patch        "Ringy Vibes ",87,69,51,5
+Patch        "50`SteelDrms",87,69,52,5
+Patch        "VKHold4Speed",87,69,53,6
+Patch        "X Perc Organ",87,69,54,6
+Patch        "Rocky Organ ",87,69,55,6
+Patch        "Purple Organ",87,69,56,6
+Patch        "Phono Organ ",87,69,57,6
+Patch        "Mid Pipe Org",87,69,58,6
+Patch        "ParisRomance",87,69,59,7
+Patch        "La Seine    ",87,69,60,7
+Patch        "VntgAccrdion",87,69,61,7
+Patch        "Oktoberfest ",87,69,62,7
+Patch        "NaturalNylon",87,69,63,9
+Patch        "Nylon Gtr VS",87,69,64,9
+Patch        "Double Nylon",87,69,65,9
+Patch        "Mellow Nylon",87,69,66,9
+Patch        "FlamencoGt X",87,69,67,9
+Patch        "El Toro Gtr ",87,69,68,9
+Patch        "Dyna Nylon  ",87,69,69,9
+Patch        "NylonGt /HO ",87,69,70,9
+Patch        "Nylon 4way  ",87,69,71,9
+Patch        "Nyl-Intro   ",87,69,72,9
+Patch        "Nylon Dreams",87,69,73,9
+Patch        "With Love   ",87,69,74,9
+Patch        "Amore Story ",87,69,75,9
+Patch        "Interlude   ",87,69,76,9
+Patch        "Sweet Tears ",87,69,77,9
+Patch        "WithALtlHelp",87,69,78,9
+Patch        "Double Track",87,69,79,10
+Patch        "Mystic Gtr  ",87,69,80,10
+Patch        "Cut Thru Wah",87,69,81,10
+Patch        "GuitaratiuG ",87,69,82,10
+Patch        "WahGt Riff  ",87,69,83,10
+Patch        "Larsen  /Aft",87,69,84,11
+Patch        "Darmstrat X ",87,69,85,11
+Patch        "Rockin' Dly ",87,69,86,11
+Patch        "DistGt Mt   ",87,69,87,11
+Patch        "GTR Heroes  ",87,69,88,11
+Patch        "X Mute Bass ",87,69,89,12
+Patch        "Nu Finger Bs",87,69,90,12
+Patch        "Soulfinger  ",87,69,91,12
+Patch        "X Finger Bs1",87,69,92,12
+Patch        "StickyOctave",87,69,93,12
+Patch        "Bass & Amp  ",87,69,94,12
+Patch        "Chorus Bass ",87,69,95,12
+Patch        "X 5String Bs",87,69,96,12
+Patch        "6-Pack Stick",87,69,97,12
+Patch        "Nu Pick Bass",87,69,98,12
+Patch        "Comp Picker ",87,69,99,12
+Patch        "X Finger Bs2",87,69,100,12
+Patch        "X Picked Bs ",87,69,101,12
+Patch        "Mutation    ",87,69,102,12
+Patch        "X Slap Bass ",87,69,103,12
+Patch        "Fuzz Mute   ",87,69,104,12
+Patch        "Doubled Bass",87,69,105,12
+Patch        "NewAge Frtls",87,69,106,12
+Patch        "Powerline   ",87,69,107,13
+Patch        "Reso SynBass",87,69,108,13
+Patch        "Synth Bassic",87,69,109,13
+Patch        "Down 4 It   ",87,69,110,13
+Patch        "Glider Bass ",87,69,111,13
+Patch        "Fundamental ",87,69,112,13
+Patch        "Artus Bass  ",87,69,113,13
+Patch        "Sweet & Low ",87,69,114,13
+Patch        "Change It   ",87,69,115,13
+Patch        "the ONE     ",87,69,116,13
+Patch        "ChoruSE ONE ",87,69,117,13
+Patch        "Eyes Bass   ",87,69,118,13
+Patch        "Secret Bass ",87,69,119,13
+Patch        "Base BoX    ",87,69,120,13
+Patch        "Nu RnB Bass ",87,69,121,13
+Patch        "D n' Bass   ",87,69,122,13
+Patch        "DnB Bass 1  ",87,69,123,13
+Patch        "Fat Bottom  ",87,69,124,13
+Patch        "Deep S-E    ",87,69,125,13
+Patch        "Nu Bace     ",87,69,126,13
+Patch        "Mini Like!  ",87,69,127,13
+Patch        "Da Chronic  ",87,70,0,13
+Patch        "Virtual RnBs",87,70,1,13
+Patch        "Not a Bass  ",87,70,2,13
+Patch        "Nu RnB Saw 1",87,70,3,13
+Patch        "Nu RnB Saw 2",87,70,4,13
+Patch        "Buzzy Bs    ",87,70,5,13
+Patch        "SBF Saw Bs  ",87,70,6,13
+Patch        "Party Bass  ",87,70,7,13
+Patch        "Tornrubber  ",87,70,8,13
+Patch        "Drop Bass   ",87,70,9,13
+Patch        "Filament    ",87,70,10,13
+Patch        "Dust Bass   ",87,70,11,13
+Patch        "Mr. Nasty   ",87,70,12,13
+Patch        "Bass Drive  ",87,70,13,13
+Patch        "Underneath  ",87,70,14,13
+Patch        "Dirt & Grime",87,70,15,13
+Patch        "Down & Dirty",87,70,16,13
+Patch        "SubOscar    ",87,70,17,13
+Patch        "Full Strings",87,70,18,14
+Patch        "X StrSection",87,70,19,14
+Patch        "Oct Strings ",87,70,20,14
+Patch        "Sahara Str  ",87,70,21,14
+Patch        "Random Mood ",87,70,22,14
+Patch        "X Hall Str  ",87,70,23,14
+Patch        "Strings Flow",87,70,24,14
+Patch        "Biggie Bows ",87,70,25,14
+Patch        "Staccato VS ",87,70,26,14
+Patch        "So Staccato ",87,70,27,14
+Patch        "Pizz'Stac VS",87,70,28,14
+Patch        "Mellow Tron ",87,70,29,14
+Patch        "Moody Tron  ",87,70,30,14
+Patch        "Tronic Str  ",87,70,31,14
+Patch        "Machine Str ",87,70,32,14
+Patch        "Symphonika  ",87,70,33,15
+Patch        "Pop Orch    ",87,70,34,15
+Patch        "Contemp'Orch",87,70,35,15
+Patch        "Orange Skin ",87,70,36,16
+Patch        "Tutti       ",87,70,37,16
+Patch        "Brass Ditt  ",87,70,38,16
+Patch        "Housechord  ",87,70,39,16
+Patch        "Mod Chord   ",87,70,40,16
+Patch        "Dance Steam ",87,70,41,16
+Patch        "Disto Stab !",87,70,42,16
+Patch        "Fairy Flute ",87,70,43,18
+Patch        "Chiffed Toot",87,70,44,18
+Patch        "Hop Flute   ",87,70,45,18
+Patch        "HimalayaPipe",87,70,46,18
+Patch        "X Brs Sect 1",87,70,47,19
+Patch        "Pop Stak Brs",87,70,48,19
+Patch        "X Brs Sect 2",87,70,49,19
+Patch        "Pop Brs wAtk",87,70,50,19
+Patch        "Hybrid Brass",87,70,51,19
+Patch        "Nu Stab Brs ",87,70,52,19
+Patch        "Heavy Brs 1 ",87,70,53,19
+Patch        "Heavy Brs 2 ",87,70,54,19
+Patch        "Wonder Brass",87,70,55,19
+Patch        "Pop Brs Sfz ",87,70,56,19
+Patch        "Pop Brs Stac",87,70,57,19
+Patch        "Brass Fall /",87,70,58,19
+Patch        "X-Saw Brass1",87,70,59,20
+Patch        "JP8000 Brass",87,70,60,20
+Patch        "X-Saw Brass2",87,70,61,20
+Patch        "Bend SynBrs ",87,70,62,20
+Patch        "Sax Heavy   ",87,70,63,21
+Patch        "FXM Alto Sax",87,70,64,21
+Patch        "Simply Nasty",87,70,65,22
+Patch        "Deep Wine   ",87,70,66,22
+Patch        "Bon Voyage  ",87,70,67,22
+Patch        "Xpress Lead ",87,70,68,22
+Patch        "BodyElectric",87,70,69,22
+Patch        "Classic Lead",87,70,70,22
+Patch        "Optik'Synth ",87,70,71,22
+Patch        "Feat Lead   ",87,70,72,22
+Patch        "X Sync Mod  ",87,70,73,22
+Patch        "SBF Lead    ",87,70,74,22
+Patch        "Hard Sync   ",87,70,75,22
+Patch        "Rezo Sync   ",87,70,76,22
+Patch        "Wire Sync   ",87,70,77,22
+Patch        "Distro FXM  ",87,70,78,22
+Patch        "Epic Lead   ",87,70,79,22
+Patch        "Crumble Syn ",87,70,80,22
+Patch        "SlippingSaws",87,70,81,22
+Patch        "Bag Lead    ",87,70,82,22
+Patch        "Dirty Saw   ",87,70,83,22
+Patch        "Wezcoast    ",87,70,84,22
+Patch        "X-Saw Lead  ",87,70,85,22
+Patch        "ActualAnalog",87,70,86,22
+Patch        "SBF Reso    ",87,70,87,22
+Patch        "SliCed Lead ",87,70,88,23
+Patch        "Synthi Fizz ",87,70,89,23
+Patch        "Mini Growl  ",87,70,90,23
+Patch        "Jupiter Lead",87,70,91,23
+Patch        "X-Pulse Lead",87,70,92,23
+Patch        "Jupi Square ",87,70,93,23
+Patch        "TriStac Lead",87,70,94,23
+Patch        "Modular Lead",87,70,95,23
+Patch        "Sinetific   ",87,70,96,23
+Patch        "Dirty D/A   ",87,70,97,23
+Patch        "EuronalSynth",87,70,98,23
+Patch        "Xtrem Sine  ",87,70,99,23
+Patch        "Killerbeez  ",87,70,100,24
+Patch        "Freeze Synth",87,70,101,24
+Patch        "JamPacked!  ",87,70,102,24
+Patch        "SawStac Chd ",87,70,103,24
+Patch        "Trancepire  ",87,70,104,24
+Patch        "Acid Lead   ",87,70,105,24
+Patch        "Tranceformer",87,70,106,24
+Patch        "Anadroid    ",87,70,107,24
+Patch        "Shroomy     ",87,70,108,24
+Patch        "SBF Nozer   ",87,70,109,24
+Patch        "Voxulizer   ",87,70,110,24
+Patch        "Wired Rez   ",87,70,111,24
+Patch        "Noize R us  ",87,70,112,24
+Patch        "Inner Voices",87,70,113,24
+Patch        "Beep Melodie",87,70,114,24
+Patch        "Alpha Hoover",87,70,115,24
+Patch        "Steel Wire  ",87,70,116,24
+Patch        "Rav-i-Toid  ",87,70,117,24
+Patch        "Rez Therapy ",87,70,118,24
+Patch        "Ivan's      ",87,70,119,24
+Patch        "Morpher     ",87,70,120,24
+Patch        "StellarTreck",87,70,121,25
+Patch        "Tekno Tone  ",87,70,122,25
+Patch        "Generator   ",87,70,123,25
+Patch        "ARP x Race  ",87,70,124,25
+Patch        "DSP Chaos   ",87,70,125,25
+Patch        "Phraserblade",87,70,126,25
+Patch        "Dancefloor  ",87,70,127,25
+Patch        "Minor Thirds",87,71,0,25
+Patch        "Strobe X    ",87,71,1,25
+Patch        "Orbiting    ",87,71,2,25
+Patch        "FX World    ",87,71,3,25
+Patch        "Mr. Fourier ",87,71,4,25
+Patch        "Nu Trance X ",87,71,5,25
+Patch        "eXisDance   ",87,71,6,25
+Patch        "Are U ready?",87,71,7,25
+Patch        "Minty Fresh ",87,71,8,25
+Patch        "Spectrums   ",87,71,9,25
+Patch        "Shape of X  ",87,71,10,25
+Patch        "Auto 5thSaws",87,71,11,25
+Patch        "Strobot     ",87,71,12,25
+Patch        "Dreamswirl  ",87,71,13,25
+Patch        "Galaxadin   ",87,71,14,25
+Patch        "Welcome2X   ",87,71,15,25
+Patch        "Space & Time",87,71,16,25
+Patch        "Cross Talk  ",87,71,17,25
+Patch        "Lava Flows  ",87,71,18,25
+Patch        "Steppin Faze",87,71,19,25
+Patch        "Reanimation ",87,71,20,25
+Patch        "VoX Chopper ",87,71,21,25
+Patch        "SquareSphere",87,71,22,25
+Patch        "Auto Sync   ",87,71,23,25
+Patch        "Vocastic    ",87,71,24,25
+Patch        "Bending Logo",87,71,25,26
+Patch        "SolarPleXus ",87,71,26,26
+Patch        "Scare       ",87,71,27,26
+Patch        "Chaoism     ",87,71,28,26
+Patch        "Hillside    ",87,71,29,26
+Patch        "Alien Voice ",87,71,30,26
+Patch        "What What?  ",87,71,31,26
+Patch        "Beyond Here ",87,71,32,26
+Patch        "Mod Scanner ",87,71,33,26
+Patch        "Gasp        ",87,71,34,26
+Patch        "Neverville  ",87,71,35,26
+Patch        "Landing Pad ",87,71,36,26
+Patch        "Celebrated  ",87,71,37,26
+Patch        "ResoSweep Up",87,71,38,26
+Patch        "The VorteX  ",87,71,39,26
+Patch        "Magic Wave  ",87,71,40,26
+Patch        "Shangri-La  ",87,71,41,26
+Patch        "CerealKiller",87,71,42,26
+Patch        "DigimaX     ",87,71,43,27
+Patch        "Trancy X    ",87,71,44,27
+Patch        "X Sweep Saws",87,71,45,27
+Patch        "X-Trance    ",87,71,46,27
+Patch        "JP-8000 Saws",87,71,47,27
+Patch        "X Super Saws",87,71,48,27
+Patch        "Exhale      ",87,71,49,27
+Patch        "SBF Voices  ",87,71,50,27
+Patch        "Stadium SBF ",87,71,51,27
+Patch        "Master X    ",87,71,52,27
+Patch        "X-panda     ",87,71,53,27
+Patch        "TDreamTouch ",87,71,54,27
+Patch        "Smooth Synth",87,71,55,27
+Patch        "Stereotype  ",87,71,56,27
+Patch        "Saw Keystep ",87,71,57,27
+Patch        "4mant Cycle ",87,71,58,27
+Patch        "Trance Sweep",87,71,59,27
+Patch        "Modular     ",87,71,60,27
+Patch        "Triple X    ",87,71,61,27
+Patch        "Angel Pipes ",87,71,62,27
+Patch        "Vint Clavier",87,71,63,27
+Patch        "Wired Synth ",87,71,64,27
+Patch        "Nu Romance  ",87,71,65,27
+Patch        "Survivoz    ",87,71,66,28
+Patch        "Ring Worldz ",87,71,67,28
+Patch        "Mashed!? :0)",87,71,68,28
+Patch        "Saturn Siren",87,71,69,28
+Patch        "Side Band X ",87,71,70,28
+Patch        "Mashy Scene ",87,71,71,28
+Patch        "Spr SideBand",87,71,72,28
+Patch        "Digitvox    ",87,71,73,28
+Patch        "Oral eXam   ",87,71,74,28
+Patch        "Timeline    ",87,71,75,28
+Patch        "Whisper Pad ",87,71,76,28
+Patch        "Orchipad    ",87,71,77,28
+Patch        "Visionary   ",87,71,78,28
+Patch        "Rave Stringy",87,71,79,28
+Patch        "InfinitePhsr",87,71,80,28
+Patch        "Jupiter 2004",87,71,81,28
+Patch        "Light Phaser",87,71,82,28
+Patch        "Life-on     ",87,71,83,28
+Patch        "Polar Morn  ",87,71,84,28
+Patch        "Saturn Rings",87,71,85,28
+Patch        "Ooh La La   ",87,71,86,28
+Patch        "Flying X    ",87,71,87,28
+Patch        "Motion Pad  ",87,71,88,29
+Patch        "Mash Pad    ",87,71,89,28
+Patch        "Xtragalactic",87,71,90,29
+Patch        "Morph Filter",87,71,91,29
+Patch        "TrnsSweepPad",87,71,92,29
+Patch        "Follow      ",87,71,93,29
+Patch        "Jupiter-X   ",87,71,94,29
+Patch        "Riven Pad   ",87,71,95,29
+Patch        "Consolament ",87,71,96,29
+Patch        "Spacious Pad",87,71,97,29
+Patch        "JD Pop Pad  ",87,71,98,29
+Patch        "Silhouette  ",87,71,99,29
+Patch        "JP-8 Phase  ",87,71,100,29
+Patch        "Nu Epic Pad ",87,71,101,29
+Patch        "Forever     ",87,71,102,29
+Patch        "Flange Dream",87,71,103,29
+Patch        "Guild Vox   ",87,71,104,29
+Patch        "5th Pad X   ",87,71,105,29
+Patch        "Evolution X ",87,71,106,29
+Patch        "Chariots    ",87,71,107,29
+Patch        "Trevor's Pad",87,71,108,25
+Patch        "Nu Pad      ",87,71,109,25
+Patch        "Fantomas Pad",87,71,110,25
+Patch        "Film Cue    ",87,71,111,30
+Patch        "Choral Sweep",87,71,112,30
+Patch        "Paradise    ",87,71,113,30
+Patch        "Sad ceremony",87,71,114,30
+Patch        "Lost Voices ",87,71,115,30
+Patch        "Talk 2 Me   ",87,71,116,30
+Patch        "Pearly Harp ",87,71,117,31
+Patch        "Nylon Harp  ",87,71,118,31
+Patch        "Skydiver    ",87,71,119,31
+Patch        "Unpluck'd   ",87,71,120,31
+Patch        "Ethno Plucks",87,71,121,31
+Patch        "SaraswatiRvr",87,71,122,31
+Patch        "Drone X     ",87,71,123,31
+Patch        "Lounge Kit  ",87,71,124,38
+Patch        "Gospel Trio ",87,71,125,38
+Patch        "xcultural   ",87,71,126,38
+Patch        "When I'm 64 ",87,71,127,38
+Patch        "Grand X     ",87,72,0,1
+Patch        "Punch Piano ",87,72,1,1
+Patch        "AbandonedPno",87,72,2,1
+Patch        "Ballad 88   ",87,72,3,1
+Patch        "Cosmo Grand ",87,72,4,1
+Patch        "Crossed EP  ",87,72,5,2
+Patch        "Dry Suitcase",87,72,6,2
+Patch        "Chuk EP     ",87,72,7,2
+Patch        "FXM EP      ",87,72,8,2
+Patch        "Bumpy EP    ",87,72,9,2
+Patch        "Organic FM  ",87,72,10,2
+Patch        "Simply Wurly",87,72,11,2
+Patch        "VintageClav ",87,72,12,3
+Patch        "Clockworx V1",87,72,13,4
+Patch        "Noisemaker  ",87,72,14,5
+Patch        "Organ Oz    ",87,72,15,6
+Patch        "Vitamin B   ",87,72,16,6
+Patch        "Chorusd C   ",87,72,17,6
+Patch        "B Keyclick  ",87,72,18,6
+Patch        "Split Bars  ",87,72,19,6
+Patch        "MultiFunk   ",87,72,20,6
+Patch        "SmokeyWater ",87,72,21,6
+Patch        "Transistor  ",87,72,22,6
+Patch        "R&Bacoustic ",87,72,23,9
+Patch        "Surf Gtr    ",87,72,24,10
+Patch        "FunkyCountry",87,72,25,10
+Patch        "PedalSteel  ",87,72,26,10
+Patch        "Strat-Egic  ",87,72,27,10
+Patch        "SmoothDrive ",87,72,28,11
+Patch        "BluesTubes  ",87,72,29,11
+Patch        "Capt.Fingerz",87,72,30,11
+Patch        "ChunkyCrunch",87,72,31,11
+Patch        "Guitar Rip  ",87,72,32,11
+Patch        "RockDriver  ",87,72,33,12
+Patch        "Filter Slap ",87,72,34,12
+Patch        "PowerUp Bass",87,72,35,13
+Patch        "Plastic3Bass",87,72,36,13
+Patch        "Matrix Bass ",87,72,37,13
+Patch        "Big Pedal   ",87,72,38,13
+Patch        "DawgBass    ",87,72,39,13
+Patch        "SF Bass     ",87,72,40,13
+Patch        "Deep Funk Bs",87,72,41,13
+Patch        "Sqr Pressure",87,72,42,13
+Patch        "House Bass  ",87,72,43,13
+Patch        "String Exp  ",87,72,44,14
+Patch        "Flap Strings",87,72,45,14
+Patch        "70`s TV Show",87,72,46,14
+Patch        "Dynam`Orch  ",87,72,47,15
+Patch        "HollywdBrass",87,72,48,15
+Patch        "Full Monty  ",87,72,49,15
+Patch        "Hero`s Theme",87,72,50,15
+Patch        "MultiHits   ",87,72,51,16
+Patch        "Stab Dance  ",87,72,52,16
+Patch        "ElectroTango",87,72,53,16
+Patch        "Power of Pan",87,72,54,18
+Patch        "FantomAxxe  ",87,72,55,22
+Patch        "Talking Mess",87,72,56,22
+Patch        "DT Lead     ",87,72,57,22
+Patch        "No Fidelity ",87,72,58,22
+Patch        "Razid Lead  ",87,72,59,22
+Patch        "Tricycle    ",87,72,60,22
+Patch        "Phuture Saw ",87,72,61,22
+Patch        "Intense Lead",87,72,62,22
+Patch        "Shining     ",87,72,63,22
+Patch        "Fat Eurolead",87,72,64,22
+Patch        "Wave-o-Shapo",87,72,65,22
+Patch        "DC Sidebands",87,72,66,22
+Patch        "SeeAttic    ",87,72,67,22
+Patch        "Retro Mono  ",87,72,68,22
+Patch        "Vintage Duck",87,72,69,23
+Patch        "LivinginSine",87,72,70,23
+Patch        "SoloSaber   ",87,72,71,23
+Patch        "Lethargy    ",87,72,72,23
+Patch        "Soul Lead   ",87,72,73,23
+Patch        "Vari-D Solo ",87,72,74,23
+Patch        "Chifferkla4 ",87,72,75,23
+Patch        "Sawdust     ",87,72,76,24
+Patch        "Phasing Arp ",87,72,77,24
+Patch        "Acid Empire ",87,72,78,24
+Patch        "Classic TB  ",87,72,79,24
+Patch        "Techno Wave ",87,72,80,24
+Patch        "Transylvania",87,72,81,24
+Patch        "Ventil8or   ",87,72,82,25
+Patch        "Encounter   ",87,72,83,25
+Patch        "Wah-Wah-Wah ",87,72,84,25
+Patch        "Moby'sReveng",87,72,85,25
+Patch        "FiltredDream",87,72,86,25
+Patch        "Space Slice ",87,72,87,25
+Patch        "Art of Trnce",87,72,88,25
+Patch        "Vocopanner  ",87,72,89,25
+Patch        "Corrugated  ",87,72,90,25
+Patch        "MightyPulses",87,72,91,25
+Patch        "Magic Rays  ",87,72,92,25
+Patch        "CosmicVoices",87,72,93,25
+Patch        "TargetX     ",87,72,94,25
+Patch        "Mean Martian",87,72,95,26
+Patch        "Transmission",87,72,96,26
+Patch        "Lektromachin",87,72,97,26
+Patch        "AlienRadio  ",87,72,98,26
+Patch        "SacredSecret",87,72,99,27
+Patch        "Angelbreeze ",87,72,100,27
+Patch        "Dream Viva  ",87,72,101,27
+Patch        "MorningRises",87,72,102,27
+Patch        "Dig-A-Logue ",87,72,103,27
+Patch        "ContactSport",87,72,104,27
+Patch        "Lunar Dance ",87,72,105,27
+Patch        "Cassiopeia  ",87,72,106,28
+Patch        "PhazeSinger ",87,72,107,28
+Patch        "EvocativePad",87,72,108,28
+Patch        "Panta Rhei  ",87,72,109,28
+Patch        "Thats Epic! ",87,72,110,28
+Patch        "Holy Breath ",87,72,111,28
+Patch        "Microcosm   ",87,72,112,28
+Patch        "Magesty Pad ",87,72,113,28
+Patch        "Native Pad  ",87,72,114,29
+Patch        "Swap Pad    ",87,72,115,29
+Patch        "Alphaphase  ",87,72,116,29
+Patch        "ThickCarpet ",87,72,117,29
+Patch        "Starchild   ",87,72,118,29
+Patch        "Silky Pad   ",87,72,119,29
+Patch        "Sineshine   ",87,72,120,29
+Patch        "Careless Vox",87,72,121,30
+Patch        "SiSi Choir  ",87,72,122,30
+Patch        "FX Orchestra",87,72,123,36
+Patch        "AnalogMotion",87,72,124,36
+Patch        "InstaGroove ",87,72,125,36
+Patch        "Radio Beats ",87,72,126,36
+Patch        "Auto RnB    ",87,72,127,36
+Rhythm       "StandardKit1",86,64,0,39
+Rhythm       "StandardKit2",86,64,1,39
+Rhythm       "StandardKit3",86,64,2,39
+Rhythm       "Rock Kit 1  ",86,64,3,39
+Rhythm       "Rock Kit 2  ",86,64,4,39
+Rhythm       "Brush Jz Kit",86,64,5,39
+Rhythm       "Orch Kit    ",86,64,6,39
+Rhythm       "909 808 Kit ",86,64,7,39
+Rhythm       "Limiter Kit ",86,64,8,39
+Rhythm       "HipHop Kit 1",86,64,9,39
+Rhythm       "HipHop Kit 2",86,64,10,39
+Rhythm       "HipHop&Latin",86,64,11,39
+Rhythm       "Machine&Hip ",86,64,12,39
+Rhythm       "R&B Kit     ",86,64,13,39
+Rhythm       "HiFi R&B Kit",86,64,14,39
+Rhythm       "Machine Kit1",86,64,15,39
+Rhythm       "4 Kit MIX   ",86,64,16,39
+Rhythm       "Kit-Euro:POP",86,64,17,39
+Rhythm       "House Kit   ",86,64,18,39
+Rhythm       "Nu Technica ",86,64,19,39
+Rhythm       "Machine Kit2",86,64,20,39
+Rhythm       "ArtificalKit",86,64,21,39
+Rhythm       "Noise Kit   ",86,64,22,39
+Rhythm       "Kick Menu   ",86,64,23,39
+Rhythm       "Snare Menu 1",86,64,24,39
+Rhythm       "Snare Menu 2",86,64,25,39
+Rhythm       "HiHat Menu  ",86,64,26,39
+Rhythm       "Rim&Tom Menu",86,64,27,39
+Rhythm       "Clp&Cym&Hit ",86,64,28,39
+Rhythm       "FX/SFX Menu ",86,64,29,39
+Rhythm       "Percussion  ",86,64,30,39
+Rhythm       "Scrh&Voi&Wld",86,64,31,39
+Rhythm       "StudioX Kit1",86,64,32,39
+Rhythm       "StudioX Kit2",86,64,33,39
+Rhythm       "X Euro Kit  ",86,64,34,39
+Rhythm       "X Hybrid Kit",86,64,35,39
+Rhythm       "Neo-Wrld Kit",86,64,36,39
+Rhythm       "PassionDrums",86,64,37,39
+Rhythm       "Organic Kit ",86,64,38,39
+Rhythm       "Arpeggiate! ",86,64,39,39

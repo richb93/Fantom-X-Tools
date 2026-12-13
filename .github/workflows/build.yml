@@ -1,0 +1,67 @@
+name: Build and release
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, windows-2025, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Linux MIDI and Tk dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev python3-tk libjack-jackd2-dev
+      - run: python -m pip install -r requirements.txt
+      - run: python test_suite.py
+      - run: python build.py
+      - run: python package_apps.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: FantomX-${{ matrix.os }}
+          path: packages/*
+          if-no-files-found: error
+          compression-level: 0
+  release:
+    needs: build
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: packages
+          merge-multiple: true
+      - name: Publish the three native archives
+        working-directory: packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          files=(FantomX-macOS-arm64.zip FantomX-Windows-x64.zip FantomX-Linux-x64.tar.gz)
+          sha256sum "${files[@]}" > SHA256SUMS.txt
+          flags=()
+          if [[ "$TAG" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Fantom-X $TAG" "${flags[@]}" --generate-notes \
+            --notes "Each archive contains Editor, Librarian and Sample Converter. Only macOS has been manually tested so far. Back up your instrument before writing." \
+            "${files[@]}" SHA256SUMS.txt
