@@ -2,7 +2,7 @@
 
 [Download releases](https://github.com/richb93/Fantom-X-Tools/releases) · [View builds](https://github.com/richb93/Fantom-X-Tools/actions)
 
-**Only the Apple silicon macOS build has been manually tested so far.** Intel macOS, Windows and Linux builds are experimental. Automated checks do not exercise real MIDI hardware or the graphical interface. Back up your sounds before writing to your instrument.
+**Only the Apple silicon macOS build has been manually tested so far.** Intel macOS, Windows and Linux builds have passed automated self-tests and remain experimental. Automated checks do not exercise real MIDI hardware or the graphical interface. Back up your sounds before writing to your instrument.
 
 Each download includes the Editor, Librarian and Sample Converter. Choose macOS (ARM64 or Intel x64), Windows (x64 or ARM64) or Linux (x64). Extract the archive first. Python is included.
 
