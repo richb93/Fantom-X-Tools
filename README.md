@@ -13,7 +13,7 @@ These Python applications run offline. Connect MIDI input and output only for co
 | Apple silicon (M1 or newer) | `Fantom-X-Tools-macOS-arm64.zip` |
 | Intel | `Fantom-X-Tools-macOS-x64.zip` |
 
-The Apple silicon beta.3 build targets macOS 11 Big Sur or later. A deployment target does not guarantee compatibility with every OS version.
+The inspected Mac binaries target macOS 11 Big Sur on Apple silicon and macOS 10.13 High Sierra on Intel. A deployment target does not guarantee compatibility with every OS version.
 
 ## Test the interfaces
 
