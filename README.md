@@ -23,6 +23,14 @@ The Sample Converter uses the original conversion dialog layout. Choose Open ima
 
 In Librarian, open examples/demo.fxl using File > Open. Duplicate the document and save a copy using File > Save As. The Library tools menu includes edit-buffer MIDI transfers, SysEx and merge operations. The Main window reads or writes selected slots or the whole displayed bank. Writing replaces instrument user memory. File > Export SMF produces user-addressed MIDI files. Transfer packet construction has been checked offline for all seven banks. Hardware verification is pending.
 
+## Librarian SVD patch banks
+
+Open a Fantom-X user bank with File → Open. Any filename ending in `.svd` or `.SVD` works. The Librarian displays the 256 user patches. Copy patches from another window and use Replace to keep the slot count fixed. Sorting the display leaves the slot order unchanged. Use Save As to make a copy before changing the original.
+
+To export from an FXL library or Main, choose Library tools → Save patches as SVD…. Choose a new output filename, then select an existing Fantom-X SVD as the template. For a 1,024-patch library, choose bank 1 (1–256), 2 (257–512), 3 (513–768) or 4 (769–1,024). Repeat with different filenames to export all four.
+
+Only the patch bank is edited. Other data, including performance, rhythm and system settings, comes from the template. Keep the FXL to retain memos. For a partial bank, replace individual patches in a copy of an existing SVD. File operations do not send MIDI. Keep a backup before transferring files to the instrument.
+
 ## Build from source
 
 Build on the target operating system using Python 3.11 or later with Tk support. The automated builds use Python 3.12 except on Windows ARM64, which uses Python 3.13. Install Git and clone the repository, or download the source archive and open a terminal in the extracted folder.
@@ -87,8 +95,8 @@ Pushes to main, pull requests and manual runs under Actions → Build and releas
 To publish a release from a tested commit, push a new version tag. For example
 
 ```sh
-git tag v0.1.0-beta.5
-git push origin v0.1.0-beta.5
+git tag v0.1.0-beta.6
+git push origin v0.1.0-beta.6
 ```
 
 After all five builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.

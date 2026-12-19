@@ -9,6 +9,7 @@ class Bank:
     header: bytes = SIGNATURE + bytes(128)
     rows: list = field(default_factory=lambda: [[] for _ in KINDS])
     tail: bytes = b''
+    svd_template: bytes | None = field(default=None, repr=False, compare=False)
 
     @classmethod
     def load(cls, data):

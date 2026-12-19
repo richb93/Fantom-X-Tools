@@ -47,6 +47,7 @@ jobs:
         if: runner.os == 'Windows'
         run: python -c "import tkinter, rtmidi, PIL._imaging, sysconfig; assert sysconfig.get_platform() == 'win-${{ matrix.os == 'windows-11-arm' && 'arm64' || 'amd64' }}'"
       - run: python test_suite.py
+      - run: python test_fans.py
       - run: python build.py
       - run: python package_apps.py
       - uses: actions/upload-artifact@v7

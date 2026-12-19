@@ -9,6 +9,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
 import mido
+import fans
 from librarian_midi import transfer_indices, received_record, user_sections,record_messages,import_user_messages,temporary_sections
 from fxl import Bank, KINDS, first_name, record_blocks, make_record, initial_bank, sound_name, memo_fields, edit_memo
 from protocol import digits, encode, number, packet, split_dump, memory_packets
@@ -722,25 +723,72 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
         if history:
             bank.rows=history.pop()
             display()
-    def save_library(choose=False):
+    fxl_type=('Fantom-X library',('*.fxl','*.FXL'))
+    svd_type=('Fantom-X user bank',('*.svd','*.SVD'))
+    def save_library(choose=False,svd=False,force_fxl=False):
         nonlocal document_path,title,saved_rows
         path=document_path
         if choose or not path:
-            path=filedialog.asksaveasfilename(parent=root,defaultextension='.fxl',filetypes=[('Fantom-X library','*.fxl')])
-        if path:
+            prefer_svd=not force_fxl and (svd or bool(path and Path(path).suffix.lower()=='.svd'))
+            ext='.svd' if prefer_svd else '.fxl'
+            path=filedialog.asksaveasfilename(parent=root,defaultextension=ext,
+                initialfile=(Path(path).stem if path else ('FANS' if prefer_svd else title))+ext,
+                filetypes=[svd_type,fxl_type] if prefer_svd else [fxl_type,svd_type])
+        if not path:return False
+        path=Path(path)
+        if path.suffix.lower()=='.svd':
+            count=len(bank.rows[0])
+            if not count or count%fans.COUNT:
+                raise ValueError('SVD requires complete banks of 256 patches. Use Replace in an existing SVD, or save as FXL.')
+            first=0
+            if count>fans.COUNT:
+                from tkinter import simpledialog
+                groups=count//fans.COUNT
+                group=simpledialog.askinteger('Export one SVD bank',
+                    f'Choose a bank from 1 to {groups}. Each bank contains 256 consecutive patches in slot order.\n'
+                    'Bank 1 starts at 1, bank 2 at 257, and so on.',
+                    initialvalue=1,minvalue=1,maxvalue=groups,parent=root)
+                if group is None:return False
+                first=(group-1)*fans.COUNT
+            subset=Bank()
+            subset.rows[0]=bank.rows[0][first:first+fans.COUNT]
+            template=bank.svd_template
+            if template is None:
+                source=filedialog.askopenfilename(parent=root,title='Choose an existing SVD to preserve its other banks',filetypes=[svd_type])
+                if not source:return False
+                template=Path(source).read_bytes()
+            if path.exists() and path.read_bytes()!=template:
+                raise ValueError('This SVD differs from the template. Choose a new filename to protect its other banks.')
+            payload=fans.dump(subset,template)
+            # SVD cannot store FXL memos or edits in the other document modes.
+            export_only=count!=fans.COUNT or any(bank.rows[1:]) or any(any(memo_fields(row,0)[1]) for row in subset.rows[0])
+            if export_only and not messagebox.askokcancel('Export patches',
+                    f'Export patches {first+1}–{first+fans.COUNT} only? Other banks come from the SVD template. Save as FXL to keep the full library and memos.',parent=root):
+                return False
+            save_bytes(path,payload)
+            status.set(f'Saved patches {first+1}–{first+fans.COUNT} to {path.name}. Other SVD banks preserved.')
+            if export_only:
+                if document_path and Path(document_path)==path:bank.svd_template=payload
+                return False
+            bank.svd_template=payload
+        elif path.suffix.lower()=='.fxl':
             save_bytes(path,bank.dump())
-            document_path=path
-            status.set(f'Saved {Path(path).name}')
-            if not main_window:
-                title=Path(path).name
-                saved_rows=[section.copy() for section in bank.rows]
-                update_title()
-            return True
-        return False
+            status.set(f'Saved {path.name}')
+        else:raise ValueError('Use .fxl or .svd for the filename.')
+        document_path=path
+        if not main_window:
+            title=path.name
+            saved_rows=[section.copy() for section in bank.rows]
+            update_title()
+        return True
     def confirm_close():
         if not main_window and bank.rows!=saved_rows:
             answer=messagebox.askyesnocancel('Fantom-X Librarian',f'Save changes to {title}?',parent=root)
-            if answer is None or (answer and not save_library()):return False
+            if answer is None:return False
+            if answer:
+                needs_fxl=bank.svd_template is not None and (len(bank.rows[0])!=fans.COUNT or
+                    any(bank.rows[1:]) or any(any(memo_fields(row,0)[1]) for row in bank.rows[0]))
+                if not save_library(choose=needs_fxl,force_fxl=needs_fxl):return False
         return True
     documents=clipboard.setdefault('documents',{})
     if not main_window:documents[root]=confirm_close
@@ -880,9 +928,10 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
         librarian(frame,midi,model,status,data,path,clipboard,selected)
     def open_bank(merge=False):
         nonlocal bank
-        path=filedialog.askopenfilename(filetypes=[('Fantom-X library','*.fxl')])
+        path=filedialog.askopenfilename(parent=root,filetypes=[('Fantom-X libraries',fxl_type[1]+svd_type[1]),fxl_type,svd_type])
         if path:
-            other=Bank.load(Path(path).read_bytes())
+            data=Path(path).read_bytes()
+            other=fans.load(data) if data[2:6]==b'SVD1' else Bank.load(data)
             if merge and main_window:
                 raise ValueError('Merge into a library document. The Main window has fixed user slots.')
             if merge:
@@ -1065,6 +1114,10 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
     scroll.place_configure(height=-115)
     box.bind('<Configure>',lambda event:preview.after_idle(paint_preview))
     display()
+    def duplicate_library():
+        copy=Bank.load(bank.dump())
+        copy.svd_template=bank.svd_template
+        child_document(copy,selected=bank_index())
     def fresh():
         child_document(Bank())
     def select_all(event=None):
@@ -1135,7 +1188,7 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
     def toggle_status():
         if status_bar.winfo_manager():status_bar.pack_forget()
         else:status_bar.pack(side='bottom',fill='x',before=pane)
-    bar=menus(root,'Fantom-XLibrarian4097',{**midi_commands,'Tool Bar':toggle_toolbar,'Status Bar':toggle_status,'All Data...':lambda:export_bank_smf(True),'Selected Data...':lambda:export_bank_smf(False),'New':fresh,'Open...':open_bank,'Copy':copy_rows,'Insert':lambda:paste_rows(False),'Replace':lambda:paste_rows(True),'Duplicate':lambda:child_document(Bank.load(bank.dump()),selected=bank_index()),
+    bar=menus(root,'Fantom-XLibrarian4097',{**midi_commands,'Tool Bar':toggle_toolbar,'Status Bar':toggle_status,'All Data...':lambda:export_bank_smf(True),'Selected Data...':lambda:export_bank_smf(False),'New':fresh,'Open...':open_bank,'Copy':copy_rows,'Insert':lambda:paste_rows(False),'Replace':lambda:paste_rows(True),'Duplicate':duplicate_library,
         **({'Delete':lambda:edit('Remove'),'Cut':lambda:cut(),'Close':close_document} if not main_window else {}),
         'Undo':undo,'Initialize':initialize_selection,'Select All':select_all,
         'Save':save_library,'Save As...':lambda:save_library(True),'Exit':exit_librarian,
@@ -1155,7 +1208,7 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
         toolbar_button(toolbar,index,action,7 if index in (3,9) else 0)
     extras=tk.Menu(bar,tearoff=False)
     bar.add_cascade(label='Library tools',menu=extras)
-    for label,cmd in [('Read current edit buffer',read_sound),('Load selected into edit buffer',audition),('Merge…',lambda:open_bank(True)),('Export selected SysEx…',export_record),('Move up',lambda:edit('Up')),
+    for label,cmd in [('Read current edit buffer',read_sound),('Load selected into edit buffer',audition),('Merge…',lambda:open_bank(True)),('Save patches as SVD…',lambda:save_library(True,True)),('Export selected SysEx…',export_record),('Move up',lambda:edit('Up')),
                      ('Move down',lambda:edit('Down')),('SysEx and MIDI files…',dumps.deiconify)]:
         extras.add_command(label=label,command=cmd)
     items=[]
