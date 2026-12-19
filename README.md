@@ -27,9 +27,9 @@ In Librarian, open examples/demo.fxl using File > Open. Duplicate the document a
 
 Open a Fantom-X user bank with File → Open. Any filename ending in `.svd` or `.SVD` works. The Librarian displays the 256 user patches. Copy patches from another window and use Replace to keep the slot count fixed. Sorting the display leaves the slot order unchanged. Use Save As to make a copy before changing the original.
 
-To export from an FXL library or Main, choose Library tools → Save patches as SVD…. Choose a new output filename, then select an existing Fantom-X SVD as the template. For a 1,024-patch library, choose bank 1 (1–256), 2 (257–512), 3 (513–768) or 4 (769–1,024). Repeat with different filenames to export all four.
+Choose Library tools → Save patches as SVD… and enter a filename. No template is needed. The Librarian writes patches in slot order and fills unused slots with INIT PATCH. A library containing more than 256 patches is too large. Copy the patches you want into a new library first.
 
-Only the patch bank is edited. Other data, including performance, rhythm and system settings, comes from the template. Keep the FXL to retain memos. For a partial bank, replace individual patches in a copy of an existing SVD. File operations do not send MIDI. Keep a backup before transferring files to the instrument.
+New SVD files contain an initialized patch bank and empty non-patch sections. When editing an existing SVD, the Librarian preserves its other sections. Keep an FXL copy for memos and other library modes. File operations do not send MIDI. Back up your instrument before transferring files.
 
 ## Build from source
 
@@ -95,8 +95,8 @@ Pushes to main, pull requests and manual runs under Actions → Build and releas
 To publish a release from a tested commit, push a new version tag. For example
 
 ```sh
-git tag v0.1.0-beta.6
-git push origin v0.1.0-beta.6
+git tag v0.1.0-beta.7
+git push origin v0.1.0-beta.7
 ```
 
 After all five builds succeed, GitHub Actions publishes the archives and SHA256SUMS.txt under Releases. Tags containing a hyphen produce prereleases. Use a tag like `v0.1.0` for a stable release. The included artwork and manuals belong to their respective owners. Review redistribution rights before making the repository public.

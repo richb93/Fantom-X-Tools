@@ -727,6 +727,7 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
     svd_type=('Fantom-X user bank',('*.svd','*.SVD'))
     def save_library(choose=False,svd=False,force_fxl=False):
         nonlocal document_path,title,saved_rows
+        if svd:fans.validate_count(len(bank.rows[0]))
         path=document_path
         if choose or not path:
             prefer_svd=not force_fxl and (svd or bool(path and Path(path).suffix.lower()=='.svd'))
@@ -738,35 +739,20 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
         path=Path(path)
         if path.suffix.lower()=='.svd':
             count=len(bank.rows[0])
-            if not count or count%fans.COUNT:
-                raise ValueError('SVD requires complete banks of 256 patches. Use Replace in an existing SVD, or save as FXL.')
-            first=0
-            if count>fans.COUNT:
-                from tkinter import simpledialog
-                groups=count//fans.COUNT
-                group=simpledialog.askinteger('Export one SVD bank',
-                    f'Choose a bank from 1 to {groups}. Each bank contains 256 consecutive patches in slot order.\n'
-                    'Bank 1 starts at 1, bank 2 at 257, and so on.',
-                    initialvalue=1,minvalue=1,maxvalue=groups,parent=root)
-                if group is None:return False
-                first=(group-1)*fans.COUNT
-            subset=Bank()
-            subset.rows[0]=bank.rows[0][first:first+fans.COUNT]
+            fans.validate_count(count)
             template=bank.svd_template
-            if template is None:
-                source=filedialog.askopenfilename(parent=root,title='Choose an existing SVD to preserve its other banks',filetypes=[svd_type])
-                if not source:return False
-                template=Path(source).read_bytes()
-            if path.exists() and path.read_bytes()!=template:
-                raise ValueError('This SVD differs from the template. Choose a new filename to protect its other banks.')
-            payload=fans.dump(subset,template)
-            # SVD cannot store FXL memos or edits in the other document modes.
-            export_only=count!=fans.COUNT or any(bank.rows[1:]) or any(any(memo_fields(row,0)[1]) for row in subset.rows[0])
-            if export_only and not messagebox.askokcancel('Export patches',
-                    f'Export patches {first+1}–{first+fans.COUNT} only? Other banks come from the SVD template. Save as FXL to keep the full library and memos.',parent=root):
+            if path.exists():
+                existing=path.read_bytes()
+                if template is not None and existing!=template:
+                    raise ValueError('This SVD has different contents. Choose a new filename to protect its other data.')
+                template=existing
+            payload=fans.dump(bank,template)
+            export_only=any(bank.rows[1:]) or any(any(memo_fields(row,0)[1]) for row in bank.rows[0])
+            if export_only and not main_window and not messagebox.askokcancel('Export patches',
+                    'Save patches only? Keep the FXL file to retain other modes and memos.',parent=root):
                 return False
             save_bytes(path,payload)
-            status.set(f'Saved patches {first+1}–{first+fans.COUNT} to {path.name}. Other SVD banks preserved.')
+            status.set(f'Saved {count} patches to {path.name}. Filled {fans.COUNT-count} slots with INIT PATCH.')
             if export_only:
                 if document_path and Path(document_path)==path:bank.svd_template=payload
                 return False
@@ -786,7 +772,7 @@ def librarian(parent,midi,model,status,document=None,document_path=None,clipboar
             answer=messagebox.askyesnocancel('Fantom-X Librarian',f'Save changes to {title}?',parent=root)
             if answer is None:return False
             if answer:
-                needs_fxl=bank.svd_template is not None and (len(bank.rows[0])!=fans.COUNT or
+                needs_fxl=bank.svd_template is not None and (len(bank.rows[0])>fans.COUNT or
                     any(bank.rows[1:]) or any(any(memo_fields(row,0)[1]) for row in bank.rows[0]))
                 if not save_library(choose=needs_fxl,force_fxl=needs_fxl):return False
         return True

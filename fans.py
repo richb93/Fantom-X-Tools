@@ -2,7 +2,7 @@
 import struct
 from functools import lru_cache
 
-from fxl import Bank, make_record, record_blocks, SLOT_COUNTS
+from fxl import initial_bank, Bank, make_record, record_blocks, SLOT_COUNTS
 from svd import Sounds, P_FORMAT, WIDTHS, packed
 
 COUNT = SLOT_COUNTS[0]
@@ -87,11 +87,52 @@ def load(data):
     return bank
 
 
-def dump(bank, template):
-    if len(bank.rows[0]) != COUNT:
-        raise ValueError('FANS.SVD needs exactly 256 patches. Use Replace to fill slots or save as FXL.')
+# Fixed section sizes, including chunk headers, in the 256-slot user file.
+SECTIONS = (
+    (b'PRFa', 78096), (b'PATa', 170000), (b'RHYa', 349712),
+    (b'SEQa', 22), (b'SMPa', 18), (b'SYSa', 368), (b'VLKa', 28),
+    (b'SYNa', 33), (b'PNLa', 19), (b'ARPa', 69520), (b'CHDa', 1936),
+    (b'PTNa', 139024), (b'PGPa', 2480), (b'VIPa', 208), (b'VIFa', 208),
+    (b'MLSa', 99728),
+)
+# Extension after the nine FXL blocks, identical in all 1,024 reference slots.
+EXTENSION = bytes.fromhex('0100ff2a3c99107a3938e000003232008000')
+
+
+@lru_cache(maxsize=1)
+def blank_svd():
+    offset = 16 * (1 + len(SECTIONS))
+    data = bytearray(offset + sum(size for _, size in SECTIONS))
+    struct.pack_into('>H4s', data, 0, offset - 2, b'SVD1')
+    for index, (tag, size) in enumerate(SECTIONS, 1):
+        struct.pack_into('>4s4sII', data, 16*index, tag, b'FANS', offset, size)
+        if tag == b'PATa':
+            struct.pack_into('>4I', data, offset, COUNT, WIDTH, 16, 0)
+            record = encode_patch(initial_bank().rows[0][0])
+            record = record[:-len(EXTENSION)] + EXTENSION
+            data[offset+16:offset+size] = record * COUNT
+        offset += size
+    return bytes(data)
+
+
+def validate_count(count):
+    if count > COUNT:
+        raise ValueError(f'This library has {count:,} patches. An SVD can hold up to {COUNT}. '
+                         'Copy 256 patches or fewer into a new library and save that library as SVD.')
+
+
+def dump(bank, template=None):
+    validate_count(len(bank.rows[0]))
+    if template is None:
+        template = bank.svd_template if bank.svd_template is not None else blank_svd()
     start = patch_offset(template)
     output = bytearray(template)
+    # Fully reset unused records, including any extension data from old slots.
+    blank = blank_svd()
+    init_start = patch_offset(blank)
+    init_record = blank[init_start:init_start+WIDTH]
+    count = len(bank.rows[0])
+    output[start+count*WIDTH:start+COUNT*WIDTH] = init_record * (COUNT-count)
     for slot, row in enumerate(bank.rows[0]):
         pos = start + slot*WIDTH
         original = template[pos:pos+WIDTH]

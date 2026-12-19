@@ -34,12 +34,30 @@ class FansTests(unittest.TestCase):
                 self.assertIn(slot,(0,120,255))
                 self.assertLess(pos,11)
 
+    def test_new_and_partial(self):
+        blocks = record_blocks(self.row,9)
+        blocks[0] = b'CUSTOM PATCH' + blocks[0][12:]
+        custom = make_record(blocks)
+        for count in (0,1,255,256):
+            bank = Bank()
+            bank.rows[0] = [custom]*count
+            for template in (None,self.raw):
+                data = fans.dump(bank,template)
+                if template is None:
+                    self.assertEqual(len(data),911672)
+                else:
+                    start = fans.patch_offset(data)
+                    end = start + 256*664
+                    self.assertEqual(data[:start]+data[end:], self.raw[:start]+self.raw[end:])
+                self.assertEqual(fans.load(data).rows[0],[custom]*count+[self.row]*(256-count))
+                self.assertEqual(len(bank.rows[0]),count)
+
     def test_invalid(self):
         for data in (b'',self.raw[:500],self.raw.replace(b'PATa',b'XXXX'),
                      self.raw.replace(b'FANS',b'FAKE'),self.raw.replace(b'RHYa',b'PATa')):
             with self.assertRaises(ValueError):fans.load(data)
         bank = fans.load(self.raw)
-        for count in (255,257):
+        for count in (257,1024):
             bank.rows[0] = [self.row]*count
             with self.assertRaises(ValueError):fans.dump(bank,self.raw)
 
